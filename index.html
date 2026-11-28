@@ -1,2 +1,13 @@
 <!DOCTYPE html>
-<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta http-equiv="refresh" content="0;url=15-index.html"><title>تواصل طفلي</title><script>location.replace("15-index.html")</script></head><body></body></html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>تواصل طفلي</title>
+<style>html,body{margin:0;background:#FFF7EA}</style></head><body>
+<script>
+(function(){var V="3",N=8;var out=[];var i=1;
+function next(){ if(i>N){ document.open();document.write(out.join(""));document.close();return; }
+ fetch("p"+i+".txt?v="+V).then(function(r){return r.text()}).then(function(t){out.push(t.replace(/\n$/,""));i++;next()})
+ .catch(function(e){document.body.innerHTML="<div style='padding:24px;font-family:sans-serif'>تعذر تحميل التطبيق. افتحي الصفحة مرة أخرى.</div>";});
+}
+next();})();
+</script></body></html>
