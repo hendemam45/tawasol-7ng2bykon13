@@ -4,7 +4,7 @@
 <title>تواصل طفلي</title>
 <style>html,body{margin:0;background:#FFF7EA}</style></head><body>
 <script>
-(function(){var V="4",N=20;var out=[];var i=1;
+(function(){var V="5",N=20;var out=[];var i=1;
 function next(){ if(i>N){ document.open();document.write(out.join(""));document.close();return; }
  fetch("q"+i+".txt?v="+V).then(function(r){return r.text()}).then(function(t){
    if(i<N&&t.charAt(t.length-1)==="\n")t=t.slice(0,-1);
