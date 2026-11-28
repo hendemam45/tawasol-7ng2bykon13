@@ -4,10 +4,11 @@
 <title>تواصل طفلي</title>
 <style>html,body{margin:0;background:#FFF7EA}</style></head><body>
 <script>
-(function(){var V="3",N=8;var out=[];var i=1;
+(function(){var V="4",N=20;var out=[];var i=1;
 function next(){ if(i>N){ document.open();document.write(out.join(""));document.close();return; }
- fetch("p"+i+".txt?v="+V).then(function(r){return r.text()}).then(function(t){out.push(t.replace(/\n$/,""));i++;next()})
- .catch(function(e){document.body.innerHTML="<div style='padding:24px;font-family:sans-serif'>تعذر تحميل التطبيق. افتحي الصفحة مرة أخرى.</div>";});
-}
+ fetch("q"+i+".txt?v="+V).then(function(r){return r.text()}).then(function(t){
+   if(i<N&&t.charAt(t.length-1)==="\n")t=t.slice(0,-1);
+   out.push(t);i++;next();
+ }).catch(function(e){document.body.innerHTML="<div style='font-family:sans-serif;padding:24px;text-align:center'>تعذر تحميل التطبيق. حدّثي الصفحة.</div>"});}
 next();})();
 </script></body></html>
