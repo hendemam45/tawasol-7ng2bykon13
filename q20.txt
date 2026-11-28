@@ -1,4 +1,6 @@
-"s24">
+
+</script>
+<div class="screen" id="s24">
 <div class="topbar"><button class="backbtn" onclick="go('s10')">→</button><div class="ttitle">تقرير للطباعة</div></div>
 <div class="psheet" id="printSheet"></div>
 <div class="pad"><button class="btn btn-mint" onclick="window.print()">طباعة / حفظ PDF</button></div>
