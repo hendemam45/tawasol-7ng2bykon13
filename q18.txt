@@ -353,7 +353,7 @@ var UI={
 "برنامج منزلي للكلام واللغة والسلوك":"A home program for speech, language, and behavior",
 "للأطفال من سنة إلى ٦ سنوات":"For children from 1 to 6 years",
 "ابدئي الآن":"Start now",
-"إعداد د. هند أحمد • استشاري أول تخاطب":"Prepared by Dr. Hend Ahmed • Senior Speech Therapy Consultant",
+"إعداد د. هند أحمد • طبيبة تخاطب":"Prepared by Dr. Hend Ahmed • Phoniatrician (speech doctor)",
 "التطبيق لا يغني عن تقييم الدكتور":"The app does not replace a doctor's evaluation",
 "لديّ حساب بالفعل":"I already have an account",
 "ملف طفلك":"Your Child's Profile",
