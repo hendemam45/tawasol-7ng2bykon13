@@ -37,7 +37,7 @@ function openAct(i){try{ulog('act',String(i))}catch(e){}var a=(LANG==='en'&&type
   document.getElementById('adCode').textContent=a[0];
   document.getElementById('adGoal').textContent=a[4];
   document.getElementById('adTools').textContent=a[5];
-  var st='';for(var j=0;j<a[6].length;j++){st+='<div class="step"><div class="n">'+(j+1)+'</div><p>'+esc(a[6][j])+'</p></div>';}
+  var st='';for(var j=0;j<a[6].length;j++){st+='<div class="step"><div class="n">'+String(j+1).replace(/\d/g,function(c){return '٠١٢٣٤٥٦٧٨٩'[c]})+'</div><p>'+esc(a[6][j])+'</p></div>';}
   document.getElementById('adSteps').innerHTML=st;
   document.getElementById('adCrit').textContent=a[7];
   document.getElementById('adSay').textContent='«'+a[8]+'»';
