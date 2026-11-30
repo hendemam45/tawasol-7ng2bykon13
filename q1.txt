@@ -288,7 +288,7 @@ audio{display:none}
 <div class="pad" style="padding-bottom:30px">
 <button class="btn btn-mint" onclick="go('s1')">ابدئي الآن</button>
 <!--                                                                                           -->
-<p class="sub-note" style="margin-top:14px">إعداد د. هند أحمد • طبيبة تخاطب<br>التطبيق لا يغني عن تقييم الدكتور</p>
+<p class="sub-note" style="margin-top:14px">التطبيق لا يغني عن تقييم الدكتور</p>
 </div>
 </div>
 
@@ -306,8 +306,8 @@ audio{display:none}
 </div>
 <div class="field"><label>ما الذي يشغل بالك؟ (يمكنك اختيار أكثر من شيء)</label>
 <div class="chips" id="goalChips">
-<button class="chip on pink" data-v="speech">لا يتكلم جيدا بعد</button>
-<button class="chip pink" data-v="lang">يفهم قليلا</button>
+<button class="chip on pink" data-v="speech">لا يتكلم جيدًا بعد</button>
+<button class="chip pink" data-v="lang">يفهم قليلًا</button>
 <button class="chip pink" data-v="beh">عناد ونوبات غضب</button>
 <button class="chip pink" data-v="skill">تركيز ومهارات</button>
 </div>
