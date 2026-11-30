@@ -15,7 +15,7 @@ mFw34Hg/zFYdjLvt055A2n8K67UI0msbiOQhUaNgSTwOK4zTMeU4xxnINc9Ve9c/TODq7ngZ0n9mX4P/
 <div class="step"><div class="sn">١</div><p>اجلسي أمام طفلك على نفس المستوى، وشغّلي الفقاعات.</p></div>
 <div class="step"><div class="sn">٢</div><p>قولي «بووو» بصوت مبالغ فيه وأنتِ تنفخين، وشجعيه يقلدك.</p></div>
 <div class="step"><div class="sn">٣</div><p>أمسكي الفقاعة قرب يده وقولي «با» عندما تفرقع.</p></div>
-<div class="step"><div class="sn">٤</div><p>إذا قال أي صوت قريب من «ب»، صفقي وقولي «أحسنت!» فورا.</p></div>
+<div class="step"><div class="sn">٤</div><p>إذا قال أي صوت قريب من «ب»، صفقي وقولي «أحسنت!» فورًا.</p></div>
 </div>
 <div style="display:flex;gap:10px;margin-top:14px">
 <button class="btn btn-mint btn-sm" style="flex:1" onclick="speak('فقاعات',0.6)">اسمعي النطق</button>
@@ -28,7 +28,7 @@ mFw34Hg/zFYdjLvt055A2n8K67UI0msbiOQhUaNgSTwOK4zTMeU4xxnINc9Ve9c/TODq7ngZ0n9mX4P/
 <div class="screen" id="s6">
 <div class="topbar"><button class="backbtn" onclick="go('s2')">→</button><div class="ttitle">لوحة النجوم</div></div>
 <div class="card" style="text-align:center">
-<p style="font-size:13px;color:var(--soft);line-height:1.9">كلما فعل <b id="tbName">طفلك</b> سلوكا جميلا، اضغطي على نجمة.<br>٥ نجوم = مكافأة متفق عليها 🎁</p>
+<p style="font-size:13px;color:var(--soft);line-height:1.9">كلما فعل <b id="tbName">طفلك</b> سلوكًا جميلًا، اضغطي على نجمة.<br>٥ نجوم = مكافأة متفق عليها 🎁</p>
 <div class="stars" id="stars">
 <div class="star" onclick="addStar(0)">★</div><div class="star" onclick="addStar(1)">★</div>
 <div class="star" onclick="addStar(2)">★</div><div class="star" onclick="addStar(3)">★</div>
@@ -53,7 +53,7 @@ mFw34Hg/zFYdjLvt055A2n8K67UI0msbiOQhUaNgSTwOK4zTMeU4xxnINc9Ve9c/TODq7ngZ0n9mX4P/
 <div class="pad"><div class="chips">
 <button class="chip on" id="tabM" onclick="schedTab('m')">☀️ الصباح</button>
 <button class="chip" id="tabN" onclick="schedTab('n')">🌙 في الليل</button>
-<button class="chip" onclick="toast('في النسخة الكاملة تضيفين روتينا بصورك')">＋ روتين جديد</button>
+<button class="chip" onclick="toast('في النسخة الكاملة تضيفين روتينًا بصورك')">＋ روتين جديد</button>
 </div></div>
 <div id="schedList"></div>
 <div class="card" style="text-align:center"><p style="font-size:12px;color:var(--soft);line-height:1.9">الطفل يضغط على كل خطوة يكملها بنفسه، وهذا يقلل نوبات الرفض ويبني الاستقلالية.</p></div>
@@ -76,7 +76,7 @@ mFw34Hg/zFYdjLvt055A2n8K67UI0msbiOQhUaNgSTwOK4zTMeU4xxnINc9Ve9c/TODq7ngZ0n9mX4P/
 
 <!-- 9 LIBRARY -->
 <div class="screen" id="s9">
-<div class="topbar"><button class="backbtn" onclick="go('s2')">→</button><div class="ttitle">مكتبة الأنشطة • ٦٠ نشاطا</div></div>
+<div class="topbar"><button class="backbtn" onclick="go('s2')">→</button><div class="ttitle">مكتبة الأنشطة • ٦٠ نشاطًا</div></div>
 <div id="libHost"></div>
 </div>
 
@@ -95,12 +95,12 @@ mFw34Hg/zFYdjLvt055A2n8K67UI0msbiOQhUaNgSTwOK4zTMeU4xxnINc9Ve9c/TODq7ngZ0n9mX4P/
 <div class="card" style="text-align:center;padding-top:26px">
 <div class="price-row">
 <div class="price-card" onclick="planOpen(0)"><span>مجاني</span><b>٠</b><span>المستوى الأول كامل</span><span class="pc-more">ما يشمله ›</span></div>
-<div class="price-card best" onclick="planOpen(1)"><div class="pc-tag">الأكثر اختيارا</div><span>شهري</span><b>٩٩ ج</b><span>كل المحتوى + التقارير</span><span class="pc-more">ما يشمله ›</span></div>
+<div class="price-card best" onclick="planOpen(1)"><div class="pc-tag">الأكثر اختيارًا</div><span>شهري</span><b>٩٩ ج</b><span>كل المحتوى + التقارير</span><span class="pc-more">ما يشمله ›</span></div>
 <div class="price-card" onclick="planOpen(2)"><span>سنوي</span><b>٧٩٩ ج</b><span>شهرين هدية</span><span class="pc-more">ما يشمله ›</span></div>
 </div>
 <ul style="text-align:right;font-size:12.5px;line-height:2.2;margin:14px 6px 8px;list-style:none">
 <li><i class="ck">✓</i> كل الأنشطة والمكتبة كاملة + خطة أسبوعية متجددة</li>
-<li><i class="ck">✓</i> ٦٠ نشاطا علاجيا و٦ قصص اجتماعية كاملة</li>
+<li><i class="ck">✓</i> ٦٠ نشاطًا علاجيًا و٦ قصص اجتماعية كاملة</li>
 <li><i class="ck">✓</i> قالب الكلمة الثلاثي: صورة ← فم البومة ← مشهد</li>
 <li><i class="ck">✓</i> ميزان مشاعري + ألبوم كلماتي + مقارنة التقدم</li>
 <li><i class="ck">✓</i> سجل نوبات ABC + بروتوكول نوبة الغضب</li>
@@ -108,7 +108,7 @@ mFw34Hg/zFYdjLvt055A2n8K67UI0msbiOQhUaNgSTwOK4zTMeU4xxnINc9Ve9c/TODq7ngZ0n9mX4P/
 <li><i class="ck">✓</i> كل المحتوى مفتوح الآن — من غير دفع</li>
 </ul>
 <button class="btn btn-pink" onclick="toast('نسخة تجريبية — الدفع غير مفعّل')">افتحي كل المحتوى</button>
-<p class="sub-note" style="margin-top:10px">نسخة تجريبية • الأسعار مقترحة والدفع غير مفعّل حاليا</p>
+<p class="sub-note" style="margin-top:10px">نسخة تجريبية • الأسعار مقترحة والدفع غير مفعّل حاليًا</p>
 </div>
 <div class="sheet" id="planSheet" onclick="if(event.target===this)planClose()"><div class="sheet-in">
   <h4 id="planTitle" style="font-size:16px;margin-bottom:2px">الخطة</h4>
@@ -122,19 +122,19 @@ mFw34Hg/zFYdjLvt055A2n8K67UI0msbiOQhUaNgSTwOK4zTMeU4xxnINc9Ve9c/TODq7ngZ0n9mX4P/
 <div class="screen" id="s12">
 <div class="topbar"><button class="backbtn" onclick="go('s2')">→</button><div class="ttitle">ميزان مشاعري</div></div>
 <div class="card" style="text-align:center">
-<p style="font-size:13px;color:var(--soft);line-height:1.9">دعي طفلك يشير إلى حالته الآن.<br>الميزان يعلمه تسمية مشاعره بدلا من التعبير عنها بالصراخ.</p>
+<p style="font-size:13px;color:var(--soft);line-height:1.9">دعي طفلك يشير إلى حالته الآن.<br>الميزان يعلمه تسمية مشاعره بدلًا من التعبير عنها بالصراخ.</p>
 <div id="moodRow" style="display:flex;justify-content:space-between;gap:6px;margin:16px 2px">
 <button class="mood" style="background:#7CCB9E" onclick="pickMood(this,'هادئ وسعيد','وضعية مثالية لنشاط جديد أو لعب حر.')"><svg class="mf" viewBox="0 0 64 64" width="46" height="46" aria-hidden="true"><defs><radialGradient id="mg1" cx="35%" cy="28%" r="80%"><stop offset="0" stop-color="#fff" stop-opacity=".9"/><stop offset=".28" stop-color="#9BE0B4"/><stop offset="1" stop-color="#4FB37D"/></radialGradient></defs><circle cx="32" cy="34" r="26" fill="#000" opacity=".12"/><circle cx="32" cy="31" r="26" fill="url(#mg1)"/><ellipse cx="23" cy="17" rx="9" ry="4.5" fill="#fff" opacity=".45" transform="rotate(-25 23 17)"/><circle cx="23" cy="27" r="3.2" fill="#3B2A20"/><circle cx="41" cy="27" r="3.2" fill="#3B2A20"/><path d="M20 36 Q32 50 44 36 Z" fill="#3B2A20"/><path d="M24 42 Q32 47 40 42" fill="#F58BA0" stroke="none"/></svg></button>
 <button class="mood" style="background:#BFE8D6" onclick="pickMood(this,'بخير','كل شيء تمام، واصلوا الخطة.')"><svg class="mf" viewBox="0 0 64 64" width="46" height="46" aria-hidden="true"><defs><radialGradient id="mg2" cx="35%" cy="28%" r="80%"><stop offset="0" stop-color="#fff" stop-opacity=".9"/><stop offset=".28" stop-color="#C9EEDD"/><stop offset="1" stop-color="#7CCBA6"/></radialGradient></defs><circle cx="32" cy="34" r="26" fill="#000" opacity=".12"/><circle cx="32" cy="31" r="26" fill="url(#mg2)"/><ellipse cx="23" cy="17" rx="9" ry="4.5" fill="#fff" opacity=".45" transform="rotate(-25 23 17)"/><circle cx="23" cy="28" r="3.2" fill="#3B2A20"/><circle cx="41" cy="28" r="3.2" fill="#3B2A20"/><path d="M22 38 Q32 46 42 38" fill="none" stroke="#3B2A20" stroke-width="3.2" stroke-linecap="round"/></svg></button>
 <button class="mood" style="background:#FFF0D2" onclick="pickMood(this,'غير مرتاح','جربوا استراحة حسية قصيرة: عناق الدب أو اللعب بالعجينة.')"><svg class="mf" viewBox="0 0 64 64" width="46" height="46" aria-hidden="true"><defs><radialGradient id="mg3" cx="35%" cy="28%" r="80%"><stop offset="0" stop-color="#fff" stop-opacity=".9"/><stop offset=".28" stop-color="#FFE9B8"/><stop offset="1" stop-color="#F2BE62"/></radialGradient></defs><circle cx="32" cy="34" r="26" fill="#000" opacity=".12"/><circle cx="32" cy="31" r="26" fill="url(#mg3)"/><ellipse cx="23" cy="17" rx="9" ry="4.5" fill="#fff" opacity=".45" transform="rotate(-25 23 17)"/><circle cx="23" cy="28" r="3.2" fill="#3B2A20"/><circle cx="41" cy="28" r="3.2" fill="#3B2A20"/><path d="M24 41 H40" stroke="#3B2A20" stroke-width="3.2" stroke-linecap="round"/></svg></button>
 <button class="mood" style="background:#F9D9B5" onclick="pickMood(this,'متوتر','التنفس السحري: اشتمّي الوردة، انفخ الشمعة، ٥ مرات.')"><svg class="mf" viewBox="0 0 64 64" width="46" height="46" aria-hidden="true"><defs><radialGradient id="mg4" cx="35%" cy="28%" r="80%"><stop offset="0" stop-color="#fff" stop-opacity=".9"/><stop offset=".28" stop-color="#FBD3A6"/><stop offset="1" stop-color="#EE9F57"/></radialGradient></defs><circle cx="32" cy="34" r="26" fill="#000" opacity=".12"/><circle cx="32" cy="31" r="26" fill="url(#mg4)"/><ellipse cx="23" cy="17" rx="9" ry="4.5" fill="#fff" opacity=".45" transform="rotate(-25 23 17)"/><circle cx="23" cy="29" r="3.2" fill="#3B2A20"/><circle cx="41" cy="29" r="3.2" fill="#3B2A20"/><path d="M22 44 Q32 36 42 44" fill="none" stroke="#3B2A20" stroke-width="3.2" stroke-linecap="round"/><path d="M17 21 L28 24 M47 21 L36 24" stroke="#3B2A20" stroke-width="2.6" stroke-linecap="round"/></svg></button>
-<button class="mood" style="background:#F3A9BE" onclick="pickMood(this,'غاضب','ركن الهدوء الآن. كلمتان فقط: أنا معك، أنتَ بأمان. الشرح لاحقا.')"><svg class="mf" viewBox="0 0 64 64" width="46" height="46" aria-hidden="true"><defs><radialGradient id="mg5" cx="35%" cy="28%" r="80%"><stop offset="0" stop-color="#fff" stop-opacity=".9"/><stop offset=".28" stop-color="#F7A3B6"/><stop offset="1" stop-color="#E0566F"/></radialGradient></defs><circle cx="32" cy="34" r="26" fill="#000" opacity=".12"/><circle cx="32" cy="31" r="26" fill="url(#mg5)"/><ellipse cx="23" cy="17" rx="9" ry="4.5" fill="#fff" opacity=".45" transform="rotate(-25 23 17)"/><circle cx="23" cy="30" r="3" fill="#3B2A20"/><circle cx="41" cy="30" r="3" fill="#3B2A20"/><path d="M23 45 Q32 38 41 45" fill="none" stroke="#3B2A20" stroke-width="3.4" stroke-linecap="round"/><path d="M16 21 L28 27 M48 21 L36 27" stroke="#3B2A20" stroke-width="3.2" stroke-linecap="round"/></svg></button>
+<button class="mood" style="background:#F3A9BE" onclick="pickMood(this,'غاضب','ركن الهدوء الآن. كلمتان فقط: أنا معك، أنتَ بأمان. الشرح لاحقًا.')"><svg class="mf" viewBox="0 0 64 64" width="46" height="46" aria-hidden="true"><defs><radialGradient id="mg5" cx="35%" cy="28%" r="80%"><stop offset="0" stop-color="#fff" stop-opacity=".9"/><stop offset=".28" stop-color="#F7A3B6"/><stop offset="1" stop-color="#E0566F"/></radialGradient></defs><circle cx="32" cy="34" r="26" fill="#000" opacity=".12"/><circle cx="32" cy="31" r="26" fill="url(#mg5)"/><ellipse cx="23" cy="17" rx="9" ry="4.5" fill="#fff" opacity=".45" transform="rotate(-25 23 17)"/><circle cx="23" cy="30" r="3" fill="#3B2A20"/><circle cx="41" cy="30" r="3" fill="#3B2A20"/><path d="M23 45 Q32 38 41 45" fill="none" stroke="#3B2A20" stroke-width="3.4" stroke-linecap="round"/><path d="M16 21 L28 27 M48 21 L36 27" stroke="#3B2A20" stroke-width="3.2" stroke-linecap="round"/></svg></button>
 </div>
 <div class="card" id="moodTip" style="display:none;background:#FFFDF2;border:1.5px dashed #E5DCC6">
 <b id="moodName" style="font-size:14px"></b>
 <p id="moodDo" style="font-size:12.5px;color:var(--soft);line-height:1.9;margin-top:6px"></p>
 </div>
-<p class="sub-note" style="margin-top:14px">الفكرة من أبحاث التنظيم الانفعالي: الطفل يتعلم أن يرى انفعاله أولا، ثم يهدّئ نفسه بمهارة تدرّب عليها وهو هادئ.</p>
+<p class="sub-note" style="margin-top:14px">الفكرة من أبحاث التنظيم الانفعالي: الطفل يتعلم أن يرى انفعاله أولًا، ثم يهدّئ نفسه بمهارة تدرّب عليها وهو هادئ.</p>
 </div>
 </div>
 
@@ -169,7 +169,7 @@ mFw34Hg/zFYdjLvt055A2n8K67UI0msbiOQhUaNgSTwOK4zTMeU4xxnINc9Ve9c/TODq7ngZ0n9mX4P/
   </div>
   <div class="card"><h4 style="font-size:14px;margin-bottom:4px">الخطوات</h4><div id="adSteps"></div>
     <div class="critbox"><span class="ni" style="vertical-align:-4px;display:inline-flex"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3.4"/></svg></span> معيار النجاح: <span id="adCrit"></span></div>
-    <div class="saybox">🗣️ جملة الأم المسجلة صوتيا: <span id="adSay"></span></div>
+    <div class="saybox">🗣️ جملة الأم المسجلة صوتيًا: <span id="adSay"></span></div>
   </div>
   <button class="btn btn-mint" style="margin:12px 18px 0" onclick="go('s5')">ابدئي النشاط الآن</button>
   <button class="btn btn-ghost" style="margin:10px 18px 0" id="adLibBtn" onclick="openBranch(window.__adCode||'')">٥ تدريبات مصوّرة لهذا النشاط ›</button>
@@ -194,18 +194,19 @@ mFw34Hg/zFYdjLvt055A2n8K67UI0msbiOQhUaNgSTwOK4zTMeU4xxnINc9Ve9c/TODq7ngZ0n9mX4P/
 
 <div class="screen" id="s17">
   <div class="topbar"><button class="backbtn" onclick="go('s2')">→</button><div class="ttitle">الإنجازات</div></div>
-  <p class="sub-note" style="margin:4px 18px 8px">٢٠ إنجازا يكسبها طفلك مع تقدمه. الإنجازات المضيئة مكتسبة، والرمادية في انتظاره.</p>
+  <p class="sub-note" style="margin:4px 18px 8px">٢٠ إنجازًا يكسبها طفلك مع تقدمه. الإنجازات المضيئة مكتسبة، والرمادية في انتظاره.</p>
   <div class="badge-grid" id="badgeGrid"></div>
 </div>
 
 <div class="screen" id="s18">
   <div class="topbar"><button class="backbtn" onclick="go('s2')">→</button><div class="ttitle">ركن الأهل</div></div>
-  <p class="sub-note" style="margin:4px 18px 0">التطبيق يدرّبك أنتِ أيضا: ١٢ درسا قصيرا يجعلك المعالِج اليومي لطفلك.</p>
-  <h5 class="sec">دروس الأهل (١٢ درسا)</h5>
+  <p class="sub-note" style="margin:4px 18px 0">التطبيق يدرّبك أنتِ أيضًا: ١٢ درسًا قصيرًا يجعلك المعالِج اليومي لطفلك.</p>
+  <h5 class="sec">دروس الأهل (١٢ درسًا)</h5>
   <div id="lessonList"></div>
   <h5 class="sec">الأسئلة الشائعة</h5>
   <div id="faqList"></div>
   <button class="btn btn-ghost" style="margin:14px 18px 0" onclick="go('s20')">📋 سجل السلوك (ABC)</button>
+<p class="sub-note" style="text-align:center;margin:22px 18px 96px">إعداد ومراجعة د. هند أحمد • طبيبة تخاطب</p>
 </div>
 
 <div class="screen" id="s19">
@@ -244,10 +245,10 @@ mFw34Hg/zFYdjLvt055A2n8K67UI0msbiOQhUaNgSTwOK4zTMeU4xxnINc9Ve9c/TODq7ngZ0n9mX4P/
 </div>
 
 <div class="screen" id="s21">
-  <div class="topbar"><button class="backbtn" onclick="go('s2')">→</button><div class="ttitle">برنامجي • ١٢ أسبوعا</div></div>
+  <div class="topbar"><button class="backbtn" onclick="go('s2')">→</button><div class="ttitle">برنامجي • ١٢ أسبوعًا</div></div>
   <div class="progt"><button id="pgA" class="on" onclick="progTab(0)">مسار الكلام الأول</button><button id="pgB" onclick="progTab(1)">مسار نطق الأصوات</button></div>
   <div id="progList" style="padding-bottom:8px"></div>
-  <div class="trackc"><b>مسار موازٍ: سلوك وتواصل (١٢ أسبوعا)</b><div id="progC" style="margin-top:8px"></div></div>
+  <div class="trackc"><b>مسار موازٍ: سلوك وتواصل (١٢ أسبوعًا)</b><div id="progC" style="margin-top:8px"></div></div>
 </div>
 
 <div class="screen" id="s23"><div class="topbar"><button class="backbtn" onclick="go('s14')">→</button><div class="ttitle">تدريبات النشاط</div></div><div id="exHost"></div></div>
@@ -310,20 +311,20 @@ bindChips('ageChips',false);bindChips('goalChips',true);
 function finishProfile(){const n=document.getElementById('kidName').value.trim();if(n){document.getElementById('homeName').textContent=n;document.getElementById('tbName').textContent=n}go('s2');toast('خطتك جاهزة 🎯')}
 // quiz
 const QS=[
-['ينفذ أمرا من خطوتين («أحضر الكرة وضعها في الصندوق»)؟','الفهم'],
+['ينفذ أمرًا من خطوتين («أحضر الكرة وضعها في الصندوق»)؟','الفهم'],
 ['يشير بشكل صحيح إلى ٣ صور عندما تسألينه «أين القطة؟»','الفهم'],
 ['يفهم أسئلة «ما هذا؟» و«من هذا؟»','الفهم'],
 ['يفهم مفاهيم: كبير/صغير، فوق/تحت، داخل/خارج؟','الفهم'],
 ['يقول ٥٠ كلمة أو أكثر؟','التعبير'],
 ['يركب كلمتين معا من لديه («أريد ماء»)؟','التعبير'],
 ['يسأل أسئلة بنفسه وليس فقط يجيب؟','التعبير'],
-['يحكي شيئا حدث له («لعبت كرة»)؟','التعبير'],
+['يحكي شيئًا حدث له («لعبت كرة»)؟','التعبير'],
 ['أنتِ وأبوه تفهمان ٧٥٪ من كلامه على الأقل؟','النطق'],
 ['ينطق ب، م، ت، ن، و، ي بشكل صحيح في أول الكلمة؟','النطق'],
 ['يأخذ دوره في الكلام واللعب؟','التواصل'],
 ['ينظر في عينيك عندما تكلمينه؟','التواصل'],
-['يلعب لعبا تخيليا (يطبخ، يتحدث في الهاتف)؟','اللعب'],
-['يقلد أصواتا أو كلمات جديدة تقولينها؟','اللعب'],
+['يلعب لعبًا تخيليًا (يطبخ، يتحدث في الهاتف)؟','اللعب'],
+['يقلد أصواتًا أو كلمات جديدة تقولينها؟','اللعب'],
 ['يتقبل الانتقال بين نشاط وآخر بتنبيه بسيط؟','السلوك'],
 ['نوبات الغضب أقل من ٣ في الأسبوع؟','السلوك']];
 const DOMLBL={'الفهم':'مجال الفهم','التعبير':'مجال التعبير','النطق':'مجال النطق','التواصل':'مجال التواصل','اللعب':'مجال اللعب','السلوك':'مجال السلوك'};
@@ -338,7 +339,7 @@ const r=document.getElementById('qResult');r.style.display='block';
 const t=document.getElementById('resTitle'),b=document.getElementById('resBadge'),x=document.getElementById('resText');
 b.textContent='النتيجة: '+toAr(score)+' من ٣٢';
 if(score>=24){t.textContent='مستوى مطمئن 🌿';b.className='badge b-ok';x.textContent='طفلك يسير بشكل جيد لعمره في المجالات الستة. واصلي خطة التنشيط اليومية، وأعيدي التقييم كل ٤ أسابيع.'}
-else if(score>=13){t.textContent='يحتاج متابعة 🌤';b.className='badge b-mid';x.textContent='هناك مجالات تحتاج تنشيطا مركزا. الخطة الأسبوعية ستبدأ من المجال الأقل لديك، وأعيدي التقييم بعد ٤ أسابيع.'}
+else if(score>=13){t.textContent='يحتاج متابعة 🌤';b.className='badge b-mid';x.textContent='هناك مجالات تحتاج تنشيطًا مركزًا. الخطة الأسبوعية ستبدأ من المجال الأقل لديك، وأعيدي التقييم بعد ٤ أسابيع.'}
 else{t.textContent='يفضل تقييم دكتور 🩺';b.className='badge b-risk';x.textContent='المؤشرات تقول إن طفلك سيستفيد من تقييم متخصص. ابدئي خطة الدعم المنزلي، واحجزي عند دكتور في أقرب وقت.'}
 }
 function resetQuiz(){qi=0;score=0;document.getElementById('qCard').style.display='block';document.getElementById('qResult').style.display='none';document.getElementById('qNum').textContent='السؤال ١ من ١٦ • '+DOMLBL[QS[0][1]];document.getElementById('qText').textContent=QS[0][0];document.getElementById('qProg').style.width='6%'}
@@ -356,7 +357,7 @@ let curTab='m';
 function schedTab(t){curTab=t;document.getElementById('tabM').classList.toggle('on',t==='m');document.getElementById('tabN').classList.toggle('on',t==='n');renderSched(t)}
 function renderSched(t){const l=document.getElementById('schedList');l.innerHTML='';SCHED[t].forEach((s,i)=>{const d=document.createElement('div');d.className='sched-item';d.innerHTML=`<div class="sic" style="background:${s[2]}">${s[0]}</div><h4>${s[1]}</h4><div class="chk">✓</div>`;d.onclick=()=>{d.classList.toggle('done');if(d.classList.contains('done'))toast('أحسنت! اكتملت خطوة ⭐')};l.appendChild(d)})}
 // story
-const STORY=[['أنا يوسف. قبل الأكل وبعد اللعب، أغسل يديّ.','أول شيء: أفتح الماء وأبلّل يديّ.','ثاني شيء: أضع الصابون وأدعك جيدا، عشرة.. عشرة!','آخر شيء: أغلق الماء وأنشّف يديّ. يداي نظيفتان! 🧼']];
+const STORY=[['أنا يوسف. قبل الأكل وبعد اللعب، أغسل يديّ.','أول شيء: أفتح الماء وأبلّل يديّ.','ثاني شيء: أضع الصابون وأدعك جيدًا، عشرة.. عشرة!','آخر شيء: أغلق الماء وأنشّف يديّ. يداي نظيفتان! 🧼']];
 let stPage=0;
 function storyNav(d){stPage=Math.min(3,Math.max(0,stPage+d));document.getElementById('stText').textContent=STORY[stPage][0];document.querySelectorAll('#stDots i').forEach((x,i)=>x.classList.toggle('on',i===stPage))}
 // library
