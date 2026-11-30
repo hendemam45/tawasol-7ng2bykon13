@@ -495,7 +495,7 @@ var UI={
 "دعي طفلك يشير إلى حالته الآن.":"Let your child point to how he feels now.",
 "الميزان يعلمه تسمية مشاعره بدلا من التعبير عنها بالصراخ.":"The meter teaches him to name his feelings instead of screaming them.",
 "طفلك يقول حالته بالألوان":"Your child says how he feels with colors",
-"بخير 🙂":"Fine 🙂","غير مرتاح 😐":"Uncomfortable 😐","غاضب 😡":"Angry 😡",
+"بخير":"Fine","غير مرتاح":"Uncomfortable","غاضب":"Angry","هادئ وسعيد":"Calm and happy","متوتر":"Worried",
 "كل شيء تمام، واصلوا الخطة.":"All is well; keep going with the plan.",
 "جربوا استراحة حسية قصيرة: عناق الدب أو اللعب بالعجينة.":"Try a short sensory break: a bear hug or playdough.",
 "ركن الهدوء الآن. كلمتان فقط: أنا معك، أنتَ بأمان. الشرح لاحقا.":"The calm corner now. Only two words: I am with you, you are safe. Explaining comes later.",
