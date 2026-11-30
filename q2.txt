@@ -29,7 +29,7 @@ CtQ3YzqVFBXY7UNTMmYYDhO7DvWbRRUXPMnNzd2JS0UUEmR4q8S2/hbR5NQnQyNkJFEDgyOegz6cEn6V
 <div class="sec-card" onclick="go('s13')"><div class="ic" style="background:#FFF0D2">📒</div><h4>ألبوم كلماتي</h4><p>كل كلمة يتقنها تُجمع هنا</p></div>
 <div class="sec-card" onclick="go('s21')"><div class="ic" style="background:#DDF3E7"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3.8" y="5.6" width="16.4" height="14.6" rx="2.6"/><path d="M8 3.4v4M16 3.4v4M3.8 10.2h16.4"/></svg></div><h4>برنامجي</h4><p>١٢ أسبوعا خطوة بخطوة</p></div>
 <div class="sec-card" onclick="go('s18')"><div class="ic" style="background:#DFF1F6">🎓</div><h4>ركن الأهل</h4><p>١٢ درسا وإجابات الخبراء</p></div>
-<div class="sec-card" onclick="go('s17')"><div class="ic" style="background:#FFF0D2">🏅</div><h4>الأوسمة</h4><p>٢٠ وساما يشجع طفلك</p></div>
+<div class="sec-card" onclick="go('s17')"><div class="ic" style="background:#FFF0D2">🏅</div><h4>الإنجازات</h4><p>٢٠ إنجازا يشجع طفلك</p></div>
 <div class="sec-card" onclick="go('s16')"><div class="ic" style="background:#FBE0E8">🌬️</div><h4>تمرين التنفس</h4><p>تهدئة قبل النوم والانفعال</p></div>
 <div class="sec-card" onclick="go('s20')"><div class="ic" style="background:#F3E3FB">📋</div><h4>سجل السلوك</h4><p>افهمي سبب كل موقف</p></div>
 <div class="sec-card" onclick="go('s22')"><div class="ic" style="background:#E3ECFB">⚙️</div><h4>الإعدادات</h4><p>الصوت والمستوى والوقت</p></div>
