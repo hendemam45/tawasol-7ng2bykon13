@@ -288,7 +288,7 @@ audio{display:none}
 <div class="pad" style="padding-bottom:30px">
 <button class="btn btn-mint" onclick="go('s1')">ابدئي الآن</button>
 <!--                                                                                           -->
-<p class="sub-note" style="margin-top:14px">إعداد د. هند أحمد • استشاري أول تخاطب<br>التطبيق لا يغني عن تقييم الدكتور</p>
+<p class="sub-note" style="margin-top:14px">إعداد د. هند أحمد • طبيبة تخاطب<br>التطبيق لا يغني عن تقييم الدكتور</p>
 </div>
 </div>
 
