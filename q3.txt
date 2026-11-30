@@ -193,8 +193,8 @@ mFw34Hg/zFYdjLvt055A2n8K67UI0msbiOQhUaNgSTwOK4zTMeU4xxnINc9Ve9c/TODq7ngZ0n9mX4P/
 </div>
 
 <div class="screen" id="s17">
-  <div class="topbar"><button class="backbtn" onclick="go('s2')">→</button><div class="ttitle">الأوسمة</div></div>
-  <p class="sub-note" style="margin:4px 18px 8px">٢٠ وساما يكسبها طفلك مع تقدمه. الأوسمة المضيئة مكتسبة، والرمادية في انتظاره.</p>
+  <div class="topbar"><button class="backbtn" onclick="go('s2')">→</button><div class="ttitle">الإنجازات</div></div>
+  <p class="sub-note" style="margin:4px 18px 8px">٢٠ إنجازا يكسبها طفلك مع تقدمه. الإنجازات المضيئة مكتسبة، والرمادية في انتظاره.</p>
   <div class="badge-grid" id="badgeGrid"></div>
 </div>
 
