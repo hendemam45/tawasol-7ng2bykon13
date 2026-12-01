@@ -112,7 +112,7 @@ function exBody(e){
   }
   if(t==='countIt'){
     var reps='';for(var i=0;i<e.n;i++){reps+='<span class="ex-rep">'+exImg(e.q)+'</span>'}
-    var nums='';for(var k=1;k<=5;k++){nums+='<button class="ex-num" onclick="exPick(this,'+(k===e.n)+','+k+')">'+k+'</button>'}
+    var nums='';for(var k=1;k<=5;k++){nums+='<button class="ex-num" onclick="exPick(this,'+(k===e.n)+','+k+')">'+('١٢٣٤٥'[k-1]||k)+'</button>'}
     return '<p class="ex-instr">عدّي الصور واختاري الرقم الصحيح.</p><div class="ex-reps">'+reps+'</div><div class="ex-nums">'+nums+'</div>';
   }
   if(t==='nameIt'){
@@ -208,7 +208,7 @@ function exSeq(el){var grid=document.getElementById('seqGrid');if(!grid||el.clas
   if(ord.length&&el.dataset.w!==ord[n]){el.classList.add('no');
     document.getElementById('seqMsg').textContent='جرّبي البطاقة التالية في الترتيب';
     setTimeout(function(){el.classList.remove('no')},700);return}
-  el.classList.add('picked');el.querySelector('.ex-ord').textContent=n+1;
+  el.classList.add('picked');el.querySelector('.ex-ord').textContent=('١٢٣٤٥٦٧٨٩'[n]||(n+1));
   if(grid.querySelectorAll('.picked').length===grid.children.length){
     document.getElementById('seqMsg').textContent='ترتيب صحيح ✓ اسمعي بالترتيب';
     var ws=[].slice.call(grid.querySelectorAll('.picked')).map(function(x){return x.dataset.w});
