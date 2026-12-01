@@ -380,7 +380,7 @@ var UI={
 "ابدئي خطة اليوم • ١٠ دقائق":"Start today's plan • 10 minutes",
 "الأقسام":"Sections",
 "مكتبة الأنشطة":"Activity Library",
-"٦٠ نشاطًا علاجيًا بالخطوات والصوت":"60 therapy activities with steps and voice",
+"٦٠ نشاطًا تدريبيا بالخطوات والصوت":"60 training activities with steps and voice",
 "مكتبة الأنشطة • ٦٠ نشاطًا":"Activity Library • 60 activities",
 "التقييم":"Screening",
 "١٦ سؤالًا في ٦ مجالات":"16 questions in 6 areas",
@@ -483,7 +483,7 @@ var UI={
 "النسخة الكاملة ⭐":"Full version ⭐",
 "مجاني":"Free","المستوى الأول كامل":"The whole first level","شهري":"Monthly","كل المحتوى + التقارير":"All content + reports","سنوي":"Yearly","شهرين هدية":"2 months free","الأكثر اختيارًا":"Most chosen",
 "✅ كل الأنشطة والمكتبة كاملة + خطة أسبوعية متجددة":"✅ All activities and the full library + a weekly renewing plan",
-"✅ ٦٠ نشاطًا علاجيًا و٦ قصص اجتماعية كاملة":"✅ 60 therapy activities and 6 full social stories",
+"✅ ٦٠ نشاطًا تدريبيا و٦ قصص اجتماعية كاملة":"✅ 60 training activities and 6 full social stories",
 "✅ قالب الكلمة الثلاثي: صورة ← فم البومة ← مشهد":"✅ The triple word template: picture <- owl's mouth <- scene",
 "✅ ميزان مشاعري + ألبوم كلماتي + مقارنة التقدم":"✅ Feelings meter + word album + progress comparison",
 "✅ سجل نوبات ABC + بروتوكول نوبة الغضب":"✅ ABC tantrum log + tantrum protocol",
@@ -514,7 +514,7 @@ var UI={
 "زفير… انفخ الشمعة 🕯️":"Breathe out... blow the candle 🕯️",
 "أحسنت! انتهى التمرين 🌟":"Well done! The exercise is finished 🌟",
 "ركن الأهل":"Parents' Corner",
-"التطبيق يدرّبك أنتِ أيضًا: ١٢ درسًا قصيرًا يجعلك المعالِج اليومي لطفلك.":"The app trains you too: 12 short lessons that make you your child's daily therapist.",
+"التطبيق يدرّبك أنتِ أيضًا: ١٢ درسًا قصيرًا يجعلك الشريك اليومي لطفلك.":"The app trains you too: 12 short lessons that make you your child's daily partner.",
 "دروس الأهل (١٢ درسًا)":"Parents' lessons (12 lessons)",
 "الأسئلة الشائعة":"Frequently asked questions",
 "الدرس":"The lesson",
@@ -543,7 +543,7 @@ var UI={
 "للأطفال أقل من ٣ سنوات لا تزيد الجلسة عن ١٠ دقائق، ويغلق التطبيق اليوم برسالة لطيفة بعدها.":"For children under 3, keep the session to 10 minutes; the app then closes the day with a gentle message.",
 "احفظي الإعدادات":"Save settings",
 "حُفظت الإعدادات ✓":"Settings saved ✓",
-"محتوى تدريبي منزلي مبني على أساليب علاج التخاطب المعروفة • التطبيق لا يغني عن تقييم الدكتور":"Home training content built on known speech-therapy methods • the app does not replace a doctor's evaluation",
+"محتوى تدريبي منزلي مبني على أساليب تدريب معروفة • التطبيق لا يغني عن تقييم الدكتور":"Home training content built on known training methods • the app does not replace a doctor's evaluation",
 "خطتك جاهزة 🎯":"Your plan is ready 🎯",
 "مهمة اليوم:":"Today's task:",
 "النجوم":"Stars",
@@ -581,7 +581,7 @@ var UI={
 
 
 var PLANS=[
- {n:'الخطة المجانية',s:'٠ جنيه • بدون بطاقة',it:['١٢ خطوة في مسار الكلام الأول','٦٠ نشاطًا علاجيًا في مكتبة الأنشطة','٦ قصص اجتماعية مصورة + أسئلة حوار','ميزان مشاعري وألبوم كلماتي (صور وتسجيلات صوتية)','لوحة النجوم والروتين المصور','تمرين التنفس ومكتبة الهدوء','تقرير الأسبوع على الشاشة']},
+ {n:'الخطة المجانية',s:'٠ جنيه • بدون بطاقة',it:['١٢ خطوة في مسار الكلام الأول','٦٠ نشاطًا تدريبيا في مكتبة الأنشطة','٦ قصص اجتماعية مصورة + أسئلة حوار','ميزان مشاعري وألبوم كلماتي (صور وتسجيلات صوتية)','لوحة النجوم والروتين المصور','تمرين التنفس ومكتبة الهدوء','تقرير الأسبوع على الشاشة']},
  {n:'الخطة الشهرية',s:'٩٩ جنيه شهريًا • إلغاء في أي وقت',it:['كل ما في الخطة المجانية','مسار نطق الأصوات كاملًا (١٢ خطوة)','دروس تدريب الأم الاثنا عشر وركن الأهل','أسئلة الأهل المجابة','مقارنة تقدم الكلمات أسبوعًا بأسبوع']},
  {n:'الخطة السنوية',s:'٧٩٩ جنيه سنويًا • شهران هدية',it:['كل ما في الخطة الشهرية','توفير يعادل شهرين مقارنة بالدفع الشهري','متابعة التقدم على مدى ١٢ أسبوعًا كاملة']}
 ];
