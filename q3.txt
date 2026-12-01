@@ -292,7 +292,7 @@ mFw34Hg/zFYdjLvt055A2n8K67UI0msbiOQhUaNgSTwOK4zTMeU4xxnINc9Ve9c/TODq7ngZ0n9mX4P/
 <script>
 const NAV_SCREENS=['s2','s3','s4','s5','s6','s7','s8','s9','s10','s11','s12','s13','s14','s15','s16','s17','s18','s19','s20','s21','s22'];
 function go(id){
-if(id==='s23'&&!(document.getElementById('exHost')&&document.getElementById('exHost').children.length)){id='s9';}
+if(id==='s23'&&!(document.getElementById('exBody')&&document.getElementById('exBody').children.length)){id='s9';}
 document.querySelectorAll('.screen').forEach(s=>s.classList.remove('active'));
 document.getElementById(id).classList.add('active');
 document.getElementById(id).scrollTop=0;
