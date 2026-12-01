@@ -295,3 +295,5 @@ ready(function(){
   if(act)setTimeout(function(){patch(act.id)},400);
 });
 })();
+
+;(function(){try{var s=document.createElement('script');s.src='care.js?v=1';document.body.appendChild(s)}catch(e){}})();
