@@ -226,7 +226,7 @@ window.fxCert=function(){
 function patchAch(){
   var s=document.getElementById("s17");if(!s||document.getElementById("fxCertCard"))return;
   var card=document.createElement("div");card.className="fx-card";card.id="fxCertCard";
-  card.innerHTML='<h4>'+MEDAL+' شهادة إنجاز طفلك</h4><p>شهادة باسم طفلك بعدد التدريبات والكلمات، جاهزة للتحميل أو المشاركة مع العائلة.</p><button class="fx-btn" onclick="fxCert()">اعرضي الشهادة</button>';
+  card.innerHTML='<h4>'+STAR+' شهادة إنجاز طفلك</h4><p>شهادة باسم طفلك بعدد التدريبات والكلمات، جاهزة للتحميل أو المشاركة مع العائلة.</p><button class="fx-btn" onclick="fxCert()">اعرضي الشهادة</button>';
   s.appendChild(card);
 }
 
@@ -267,7 +267,7 @@ function patchMouth(){
   var txt=s.textContent||"";
   if(!/فقاعات|التنفس والصوت|الشفتين|اللسان|النفخ/.test(txt))return;
   var card=document.createElement("div");card.className="fx-card";card.id="fxMouthCard";
-  card.innerHTML='<h4>'+MEDAL.replace('MEDAL','')+' شاهدي الحركة</h4><p>حركات بطيئة يقلّدها طفلك: النفخ، واللسان إلى أعلى، ولعق الشفتين.</p>'
+  card.innerHTML='<h4>'+STAR+' شاهدي الحركة</h4><p>حركات بطيئة يقلّدها طفلك: النفخ، واللسان إلى أعلى، ولعق الشفتين.</p>'
     +'<div class="fx-mouths">'
     +'<div class="fx-mouth">'+mouthSVG("blow")+'<div>النفخ بقوة</div></div>'
     +'<div class="fx-mouth">'+mouthSVG("up")+'<div>اللسان إلى أعلى</div></div>'
