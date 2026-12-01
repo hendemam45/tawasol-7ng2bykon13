@@ -15,7 +15,7 @@ var DIAL=[['eg','مصرية'],['gu','خليجية'],['lv','شامية'],['ar','�
 var LS=window.localStorage;
 function ld(k,d){try{var v=LS.getItem('care.'+k);return v?JSON.parse(v):d}catch(e){return d}}
 function sv(k,v){try{LS.setItem('care.'+k,JSON.stringify(v))}catch(e){}}
-var S=ld('s',{sensory:false,slow:false,mute:false,children:[],cur:0,log:[],track:[],sound:{},flags:{}});
+var S=ld('s',{sensory:false,slow:false,mute:false,children:[],cur:0,log:[],track:[],sound:{},flags:{},rate:{}});
 function save(){sv('s',S)}
 function child(){return S.children[S.cur]||null}
 function today(){var d=new Date();return d.getFullYear()+'-'+('0'+(d.getMonth()+1)).slice(-2)+'-'+('0'+d.getDate()).slice(-2)}
@@ -134,12 +134,13 @@ b.onclick=open;document.body.appendChild(b)}
 function open(){gateOK=false;render()}
 function close(){if(ov){ov.remove();ov=null}if(mr&&mr.state==='recording')try{mr.stop()}catch(e){}}
 
+var afterGate=null,ses=false;
 function gate(){
 var a=6+Math.floor(Math.random()*5),b=6+Math.floor(Math.random()*4),c=3+Math.floor(Math.random()*6);
 var ans=a*b+c;
 mk('<div id="cr-top"><h2>بوابة الوالدين</h2><button class="cr-b s" id="cr-x">إغلاق</button></div><div id="cr-bd"><div class="cr-c"><h3>هذه المنطقة للكبار</h3><p>احسب الناتج لتفتح الإعدادات والاشتراكات والروابط:</p><p style="font-size:24px;text-align:center">'+ar(a)+' × '+ar(b)+' + '+ar(c)+' = ؟</p><input class="cr-in" id="cr-g" inputmode="numeric" placeholder="اكتب الناتج بالأرقام"><button class="cr-b" id="cr-ok">دخول</button><div id="cr-gm" class="cr-note"></div></div></div>');
-ov.querySelector('#cr-x').onclick=close;
-ov.querySelector('#cr-ok').onclick=function(){var v=ov.querySelector('#cr-g').value.replace(/[٠-٩]/g,function(d){return '٠١٢٣٤٥٦٧٨٩'.indexOf(d)});if(parseInt(v,10)===ans){gateOK=true;render()}else{ov.querySelector('#cr-gm').textContent='الناتج غير صحيح، حاول مرة أخرى.';}}}
+ov.querySelector('#cr-x').onclick=function(){afterGate=null;close()};
+ov.querySelector('#cr-ok').onclick=function(){var v=ov.querySelector('#cr-g').value.replace(/[٠-٩]/g,function(d){return '٠١٢٣٤٥٦٧٨٩'.indexOf(d)});if(parseInt(v,10)===ans){ses=true;if(afterGate){var f=afterGate;afterGate=null;close();f()}else{gateOK=true;render()}}else{ov.querySelector('#cr-gm').textContent='الناتج غير صحيح، حاول مرة أخرى.';}}}
 function mk(h){if(!ov){ov=document.createElement('div');ov.id='cr-ov';document.body.appendChild(ov)}ov.innerHTML=h}
 
 function render(){
@@ -267,10 +268,11 @@ function recList(){recAll(function(a){var el=ov&&ov.querySelector('#cr-rlist');i
 var h='';var kids=a.filter(function(r){return r.kind==='c'});
 if(kids.length>1)h+='<div class="cr-c"><h3>مقارنة قبل وبعد</h3><p class="cr-note">أول تسجيل لصوت الطفل مقابل آخر تسجيل.</p><div class="cr-row"><button class="cr-b s" data-pl="'+kids[0].id+'">أول تسجيل</button><button class="cr-b" data-pl="'+kids[kids.length-1].id+'">آخر تسجيل</button></div></div>';
 h+='<div class="cr-c"><h3>الحفظ</h3>';if(!a.length)h+='<p class="cr-note">لا تسجيلات بعد.</p>';
-a.forEach(function(r){h+='<div class="cr-row" style="justify-content:space-between"><span>'+esc(r.lbl)+' <span class="cr-note">('+(r.kind==='c'?'الطفل':'الوالد')+' - '+new Date(r.t).toLocaleDateString('ar-EG')+')</span></span><span><button class="cr-b s" data-pl="'+r.id+'">تشغيل</button><button class="cr-b w" data-rd="'+r.id+'">حذف</button></span></div>'});
+a.forEach(function(r){h+='<div class="cr-row" style="justify-content:space-between"><span>'+esc(r.lbl)+' <span class="cr-note">('+(r.kind==='c'?'الطفل':'الوالد')+' - '+new Date(r.t).toLocaleDateString('ar-EG')+')</span></span><span>'+(r.kind==='c'?'<select class="cr-in" style="width:auto;min-height:44px" data-rt="'+r.id+'"><option value="">تقدير يدوي</option>'+[1,2,3,4,5].map(function(n){return '<option value="'+n+'"'+(S.rate&&S.rate[r.id]==n?' selected':'')+'>'+ar(n)+' من ٥</option>'}).join('')+'</select>':'')+'<button class="cr-b s" data-pl="'+r.id+'">تشغيل</button><button class="cr-b w" data-rd="'+r.id+'">حذف</button></span></div>'});
 h+='</div>';el.innerHTML=h;
 var by={};a.forEach(function(r){by[r.id]=r});
 el.querySelectorAll('[data-pl]').forEach(function(b){b.onclick=function(){var r=by[b.dataset.pl];if(r){var au=new Audio(URL.createObjectURL(r.blob));au.__crKeep=1;au.play()}}});
+el.querySelectorAll('[data-rt]').forEach(function(b){b.onchange=function(){S.rate=S.rate||{};if(b.value)S.rate[b.dataset.rt]=+b.value;else delete S.rate[b.dataset.rt];save()}});
 el.querySelectorAll('[data-rd]').forEach(function(b){b.onclick=function(){recDel(b.dataset.rd,recList)}})})}
 
 function report(){
@@ -284,6 +286,17 @@ var fl=FLAGS.filter(function(f,i){return S.flags[i]});h+='<h2>علامات ال�
 h+='<p style="font-size:12px">هذا التقرير من تعبئة الوالد ولا يعد تشخيصًا.</p>';
 w.innerHTML=h;window.print()}
 
+
+/* ---------- gate for the apps' own parent/settings/plans screens ---------- */
+function askGate(cb){afterGate=cb;gateOK=false;gate()}
+if(APP==='taleeq'||APP==='qamoos'){
+ var lastOk=location.hash;
+ window.addEventListener('hashchange',function(){var h=location.hash;if(/^#\/par/.test(h)&&!ses){var t=h;location.hash=/^#\/par/.test(lastOk)?'#/':lastOk;askGate(function(){location.hash=t})}else lastOk=h});
+ if(/^#\/par/.test(location.hash)){var t0=location.hash;location.hash='#/';lastOk='#/';askGate(function(){location.hash=t0})}
+}
+if(APP==='tawasol'){
+ (function w(){if(typeof window.go!=='function'){return setTimeout(w,400)}if(window.go.__cr)return;var o=window.go;window.go=function(id){if((id==='s11'||id==='s22')&&!ses){askGate(function(){o(id)});return}return o.apply(this,arguments)};window.go.__cr=1})();
+}
 /* ---------- mute effects ---------- */
 try{var _AC=window.AudioContext||window.webkitAudioContext;if(_AC){var _o=_AC.prototype.createOscillator;_AC.prototype.createOscillator=function(){var o=_o.apply(this,arguments);if(S.mute){var _s=o.start;o.start=function(){try{_s.apply(o,[0,0,0])}catch(e){}};}return o}}}catch(e){}
 
