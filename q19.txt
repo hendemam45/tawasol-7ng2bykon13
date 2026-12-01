@@ -197,7 +197,7 @@ function exMem(i,k,im){
   var el=document.getElementById('mem'+i);if(!el||el.classList.contains('open'))return;
   el.classList.add('open');el.innerHTML=exImg(im)+'<span>'+k+'</span>';
   el.dataset.k=k;
-  var open=[].slice.call(document.querySelectorAll('.ex-mem.open'));
+  var open=[].slice.call(document.querySelectorAll('.ex-mem.open:not(.ok)'));
   if(open.length===2){
     if(open[0].dataset.k===open[1].dataset.k){open.forEach(function(o){o.classList.add('ok')});libMark(exKey());
       var m=document.getElementById('memMsg');if(m)m.textContent='زوج صحيح ✓';}
