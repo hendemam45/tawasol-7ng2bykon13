@@ -188,7 +188,7 @@ function libRec(btn){
     libRecorder.onstop=function(){st.getTracks().forEach(function(t){t.stop()});
       var blob=new Blob(libChunks,{type:libRecorder.mimeType||'audio/webm'});
       libAudio=URL.createObjectURL(blob);libRecorder=null;
-      if(btn)btn.textContent='🎙️ سجّلي مرة أخرى';toast('سُجّل ✓ اسمعي نفسك');libMark(exKey())};
+      if(btn)btn.textContent='🎙️ سجّلي مرة أخرى';toast('سُجّل ✓ اسمعي نفسك');libMark(exKey());setTimeout(libPlay,700)};
     libRecorder.start();if(btn)btn.textContent='⏹️ أوقفي التسجيل';
   }).catch(function(){toast('لم يُسمح بالميكروفون')});
 }
