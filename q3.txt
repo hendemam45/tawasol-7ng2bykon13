@@ -99,7 +99,7 @@ mFw34Hg/zFYdjLvt055A2n8K67UI0msbiOQhUaNgSTwOK4zTMeU4xxnINc9Ve9c/TODq7ngZ0n9mX4P/
 </div>
 <ul style="text-align:right;font-size:12.5px;line-height:2.2;margin:14px 6px 8px;list-style:none">
 <li><i class="ck">✓</i> كل الأنشطة والمكتبة كاملة + خطة أسبوعية متجددة</li>
-<li><i class="ck">✓</i> ٦٠ نشاطًا علاجيًا و٦ قصص اجتماعية كاملة</li>
+<li><i class="ck">✓</i> ٦٠ نشاطًا تدريبيا و٦ قصص اجتماعية كاملة</li>
 <li><i class="ck">✓</i> قالب الكلمة الثلاثي: صورة ← فم البومة ← مشهد</li>
 <li><i class="ck">✓</i> ميزان مشاعري + ألبوم كلماتي + مقارنة التقدم</li>
 <li><i class="ck">✓</i> سجل نوبات ABC + بروتوكول نوبة الغضب</li>
@@ -199,7 +199,7 @@ mFw34Hg/zFYdjLvt055A2n8K67UI0msbiOQhUaNgSTwOK4zTMeU4xxnINc9Ve9c/TODq7ngZ0n9mX4P/
 
 <div class="screen" id="s18">
   <div class="topbar"><button class="backbtn" onclick="go('s2')">→</button><div class="ttitle">ركن الأهل</div></div>
-  <p class="sub-note" style="margin:4px 18px 0">التطبيق يدرّبك أنتِ أيضًا: ١٢ درسًا قصيرًا يجعلك المعالِج اليومي لطفلك.</p>
+  <p class="sub-note" style="margin:4px 18px 0">التطبيق يدرّبك أنتِ أيضًا: ١٢ درسًا قصيرًا يجعلك الشريك اليومي لطفلك.</p>
   <h5 class="sec">دروس الأهل (١٢ درسًا)</h5>
   <div id="lessonList"></div>
   <h5 class="sec">الأسئلة الشائعة</h5>
@@ -265,7 +265,7 @@ mFw34Hg/zFYdjLvt055A2n8K67UI0msbiOQhUaNgSTwOK4zTMeU4xxnINc9Ve9c/TODq7ngZ0n9mX4P/
   <div class="setrow"><h4>مدة الجلسة اليومية</h4><div class="chips"><div class="chip on">١٠ دقائق</div><div class="chip">١٥ دقيقة</div><div class="chip">٢٠ دقيقة</div></div>
     <p style="font-size:11px;color:var(--soft);margin-top:8px;line-height:1.8">للأطفال أقل من ٣ سنوات لا تزيد الجلسة عن ١٠ دقائق، ويغلق التطبيق اليوم برسالة لطيفة بعدها.</p></div>
   <button class="btn btn-mint" style="margin:14px 18px 0" onclick="toast('حُفظت الإعدادات ✓');go('s2')">احفظي الإعدادات</button>
-  <p class="sub-note" style="margin-top:14px;text-align:center">محتوى تدريبي منزلي مبني على أساليب علاج التخاطب المعروفة • التطبيق لا يغني عن تقييم الدكتور</p>
+  <p class="sub-note" style="margin-top:14px;text-align:center">محتوى تدريبي منزلي مبني على أساليب تدريب معروفة • التطبيق لا يغني عن تقييم الدكتور</p>
 </div>
 
 <!-- overlays -->
