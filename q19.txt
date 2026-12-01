@@ -176,7 +176,7 @@ function exWord(i,w){var box=document.getElementById('sentBox');if(!box)return;
   }}
 function exSay(){var box=document.getElementById('sentBox');if(!box)return;
   var ws=[].slice.call(box.querySelectorAll('.ex-w')).map(function(s){return s.textContent});
-  speak(ws.join(' '),0.75);}
+  speakSeq(ws);}
 var libRecorder=null,libChunks=[],libAudio=null;
 function libRec(btn){
   if(libRecorder){try{libRecorder.stop()}catch(e){};return}
@@ -212,7 +212,7 @@ function exSeq(el){var grid=document.getElementById('seqGrid');if(!grid||el.clas
   if(grid.querySelectorAll('.picked').length===grid.children.length){
     document.getElementById('seqMsg').textContent='ترتيب صحيح ✓ اسمعي بالترتيب';
     var ws=[].slice.call(grid.querySelectorAll('.picked')).map(function(x){return x.dataset.w});
-    speak(ws.join('، ثم '),0.85);libMark(exKey());setTimeout(function(){libNext()},1200);}}
+    speakSeq(ws);libMark(exKey());setTimeout(function(){libNext()},1200);}}
 function exPickSort(el){var p=document.getElementById('sortPool');if(p)el.classList.add('held');
   var held=document.querySelector('.ex-card.held');if(held&&held!==el)held.classList.remove('held');
   document.getElementById('sortMsg').textContent='اختاري السلة المناسبة';}
