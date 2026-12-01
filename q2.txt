@@ -8,7 +8,7 @@ CtQ3YzqVFBXY7UNTMmYYDhO7DvWbRRUXPMnNzd2JS0UUEmR4q8S2/hbR5NQnQyNkJFEDgyOegz6cEn6V
 </div>
 <div class="plan-item" onclick="go('s4')">
 <div class="num" style="background:var(--mint)">٢</div>
-<div class="body"><h4>نشاط اللغة: المكعبات</h4><p>تسمية ألوان وتنفيذ أوامر</p></div>
+<div class="body"><h4>نشاط الفهم: أحضر + اسم</h4><p>تنفيذ أمر بكلمة واحدة</p></div>
 <div class="time">٤ دقائق</div>
 </div>
 <div class="plan-item" onclick="openStory(3)">
@@ -72,9 +72,9 @@ CtQ3YzqVFBXY7UNTMmYYDhO7DvWbRRUXPMnNzd2JS0UUEmR4q8S2/hbR5NQnQyNkJFEDgyOegz6cEn6V
 <div class="body"><h4>الفقاعات</h4><p>تقوية عضلات الفم + صوت «ب»</p></div>
 <div class="time">٣ د</div>
 </div>
-<div class="plan-item" onclick="go('s5')">
+<div class="plan-item" onclick="openAct(8)">
 <div class="num" style="background:var(--mint)">٢</div>
-<div class="body"><h4>المكعبات</h4><p>ألوان + أوامر بسيطة «أحضر الأحمر»</p></div>
+<div class="body"><h4>أحضر + اسم</h4><p>أوامر بسيطة بكلمة واحدة «أحضر الكوب»</p></div>
 <div class="time">٤ د</div>
 </div>
 <div class="plan-item" onclick="openStory(3)">
