@@ -74,7 +74,7 @@ function libDone(key){var p=libState.done;return !!p[key]}
 function exImg(n){var k=String(n||'').replace(/^ال/,'');return '<div class="ex-img">'+(SPO[n]||SPO[k]||'<div class="ex-img-x">?</div>')+'</div>'}
 function libBranch(code){for(var i=0;i<EXLIB.length;i++){if(EXLIB[i].code===code)return i}return -1}
 function openBranch(code){var i=libBranch(code);if(i<0){toast('لا توجد تدريبات لهذا النشاط');return}
-  libState.bi=i;libState.ei=0;libState.done=libLoad();go('s23');renderEx();}
+  libState.bi=i;libState.ei=0;libState.done=libLoad();renderEx();go('s23');}
 function libNext(){var b=EXLIB[libState.bi];if(libState.ei<b.ex.length-1){libState.ei++;renderEx()}else{go('s14');toast('أكملتِ تدريبات هذا النشاط ⭐')}}
 function libPrev(){if(libState.ei>0){libState.ei--;renderEx()}}
 function exKey(){var b=EXLIB[libState.bi];return b.code+'#'+libState.ei}
