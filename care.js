@@ -330,6 +330,7 @@ var n=document.createElement('div');n.style.cssText='position:fixed;top:66px;lef
 n.innerHTML='<span>خطة اليوم لـ'+esc(c.name)+' جاهزة في ركن الأسرة (٥ إلى ١٠ دقائق).</span> <button class="cr-b s" style="min-height:44px">لاحقًا</button>';n.querySelector('button').onclick=function(){n.remove()};document.body.appendChild(n);setTimeout(function(){n.remove()},9000)}
 
 function init(){fab();setTimeout(remind,2500)}
+;(function(){try{if(!('serviceWorker' in navigator))return;if(APP==='qamoos'||APP==='taleeq'||APP==='tawasol'){navigator.serviceWorker.register('cr-sw.js').catch(function(){})}}catch(e){}})();
 window.__care={open:open,S:function(){return S}};
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init();
 })();
