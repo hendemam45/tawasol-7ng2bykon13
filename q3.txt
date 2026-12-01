@@ -19,7 +19,7 @@ mFw34Hg/zFYdjLvt055A2n8K67UI0msbiOQhUaNgSTwOK4zTMeU4xxnINc9Ve9c/TODq7ngZ0n9mX4P/
 </div>
 <div style="display:flex;gap:10px;margin-top:14px">
 <button class="btn btn-mint btn-sm" style="flex:1" onclick="speak('فقاعات',0.6)">اسمعي النطق</button>
-<button class="btn btn-pink btn-sm" style="flex:1" onclick="toast('أحسنت! سُجّل النشاط ⭐');go('s6')">أنهينا النشاط</button>
+<button class="btn btn-pink btn-sm" style="flex:1" onclick="ulog('act','plan-bubbles');toast('أحسنت! سُجّل النشاط ⭐');go('s6')">أنهينا النشاط</button>
 </div>
 </div>
 </div>
@@ -53,7 +53,6 @@ mFw34Hg/zFYdjLvt055A2n8K67UI0msbiOQhUaNgSTwOK4zTMeU4xxnINc9Ve9c/TODq7ngZ0n9mX4P/
 <div class="pad"><div class="chips">
 <button class="chip on" id="tabM" onclick="schedTab('m')">☀️ الصباح</button>
 <button class="chip" id="tabN" onclick="schedTab('n')">🌙 في الليل</button>
-<button class="chip" onclick="toast('في النسخة الكاملة تضيفين روتينًا بصورك')">＋ روتين جديد</button>
 </div></div>
 <div id="schedList"></div>
 <div class="card" style="text-align:center"><p style="font-size:12px;color:var(--soft);line-height:1.9">الطفل يضغط على كل خطوة يكملها بنفسه، وهذا يقلل نوبات الرفض ويبني الاستقلالية.</p></div>
@@ -171,7 +170,7 @@ mFw34Hg/zFYdjLvt055A2n8K67UI0msbiOQhUaNgSTwOK4zTMeU4xxnINc9Ve9c/TODq7ngZ0n9mX4P/
     <div class="critbox"><span class="ni" style="vertical-align:-4px;display:inline-flex"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3.4"/></svg></span> معيار النجاح: <span id="adCrit"></span></div>
     <div class="saybox">🗣️ جملة الأم المسجلة صوتيًا: <span id="adSay"></span></div>
   </div>
-  <button class="btn btn-mint" style="margin:12px 18px 0" onclick="go('s5')">ابدئي النشاط الآن</button>
+  <button class="btn btn-mint" style="margin:12px 18px 0" onclick="ulog('act',window.__adCode||'');toast('أحسنت! سُجّل النشاط ⭐');go('s9')">سجّلي أنّنا أنهينا النشاط</button>
   <button class="btn btn-ghost" style="margin:10px 18px 0" id="adLibBtn" onclick="openBranch(window.__adCode||'')">٥ تدريبات مصوّرة لهذا النشاط ›</button>
 </div>
 
