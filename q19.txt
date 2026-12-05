@@ -79,11 +79,31 @@ function libNext(){var b=EXLIB[libState.bi];if(libState.ei<b.ex.length-1){libSta
 function libPrev(){if(libState.ei>0){libState.ei--;renderEx()}}
 function exKey(){var b=EXLIB[libState.bi];return b.code+'#'+libState.ei}
 
+var _waitT=null;
+function arNum(n){var d='٠١٢٣٤٥٦٧٨٩';return String(n).split('').map(function(c){return d[+c]||c}).join('')}
+function waitIdle(){return '<button class="wait-btn" onclick="waitStart()"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"></circle><path d="M12 7.5v5l3 1.8"></path></svg> استنى ١٠ ثواني</button>'}
+function waitStart(){
+  var w=document.getElementById('waitWrap');if(!w)return;
+  if(_waitT){clearInterval(_waitT);_waitT=null}
+  var left=10;
+  w.innerHTML='<div class="wait-card"><div class="wait-top"><span class="wait-line">اسكت، شاور، استنى</span><span class="wait-num">'+arNum(left)+'</span></div><div class="wait-bar"><i style="width:100%"></i></div></div>';
+  var num=w.querySelector('.wait-num'),bar=w.querySelector('.wait-bar i');
+  _waitT=setInterval(function(){
+    left--;
+    if(num)num.textContent=arNum(left);
+    if(bar)bar.style.width=(left*10)+'%';
+    if(left<=0){clearInterval(_waitT);_waitT=null;
+      w.innerHTML='<div class="wait-card wait-done"><div class="wait-top"><span class="wait-line">دور الطفل الآن</span><button class="wait-again" onclick="waitStart()">تاني</button></div></div>';
+    }
+  },1000);
+}
 function renderEx(){
+  if(_waitT){clearInterval(_waitT);_waitT=null}
   var b=EXLIB[libState.bi],e=b.ex[libState.ei],sc=document.getElementById('s23');if(!sc||!b)return;
   var dots='';for(var i=0;i<b.ex.length;i++){dots+='<span class="ex-dot'+(i===libState.ei?' on':'')+(libDone(b.code+'#'+i)?' done':'')+'"></span>';}
   var h='<div class="topbar"><button class="backbtn" onclick="go(\'s14\')">→</button><div class="ttitle">'+esc(b.name)+'</div></div>';
   h+='<div class="ex-head"><div><div class="ex-crumb">'+esc(b.dom)+' • تدريب '+e.n+' من '+b.ex.length+'</div><h4 class="ex-title">'+esc(e.title)+'</h4></div><div class="ex-dots">'+dots+'</div></div>';
+  h+='<div class="wait-wrap" id="waitWrap">'+waitIdle()+'</div>';
   h+='<div id="exBody" class="ex-body">'+exBody(e)+'</div>';
   h+='<div class="ex-foot"><button class="btn btn-ghost btn-sm" style="flex:1" onclick="libPrev()" '+((libState.ei===0)?'disabled':'')+'>السابق</button>'
     +'<button class="btn btn-mint btn-sm" style="flex:2" onclick="libNext()">'+(libState.ei===b.ex.length-1?'إنهاء النشاط ✓':'‹ التدريب التالي')+'</button></div>';
