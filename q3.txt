@@ -205,6 +205,11 @@ mFw34Hg/zFYdjLvt055A2n8K67UI0msbiOQhUaNgSTwOK4zTMeU4xxnINc9Ve9c/TODq7ngZ0n9mX4P/
   <h5 class="sec">الأسئلة الشائعة</h5>
   <div id="faqList"></div>
   <button class="btn btn-ghost" style="margin:14px 18px 0" onclick="go('s20')">📋 سجل السلوك (ABC)</button>
+<div class="card" style="margin:14px 18px 0;background:#F1F7F5">
+<b style="font-size:14px">موافقة الأهل على الميكروفون</b>
+<p style="font-size:13px;line-height:2;margin-top:6px">التسجيل الصوتي مغلق افتراضيًا. عند فتحه يستطيع طفلك تسجيل صوته ليسمع نطقه ويقارنه. التسجيلات تبقى على الجهاز فقط ولا تُرسل إلى أي جهة.</p>
+<button class="btn btn-ghost" id="micTog" onclick="twMicToggle()">السماح بالتسجيل الصوتي</button>
+</div>
 <p class="sub-note" style="text-align:center;margin:22px 18px 96px">إعداد ومراجعة د. هند أحمد • طبيبة تخاطب</p>
 </div>
 

@@ -201,6 +201,7 @@ var libRecorder=null,libChunks=[],libAudio=null;
 function libRec(btn){
   if(libRecorder){try{libRecorder.stop()}catch(e){};return}
   if(!(navigator.mediaDevices&&navigator.mediaDevices.getUserMedia)){toast('المتصفح لا يدعم التسجيل');return}
+  if(!twMicOK()){toast('التسجيل الصوتي مغلق. يُفعَّل بموافقة ولي الأمر من ركن الأهل.');return}
   navigator.mediaDevices.getUserMedia({audio:true}).then(function(st){
     try{libRecorder=new MediaRecorder(st)}catch(e){toast('تعذر بدء التسجيل');return}
     libChunks=[];
