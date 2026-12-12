@@ -1,0 +1,12 @@
+{
+ "name": "تواصل طفلي",
+ "short_name": "تواصل طفلي",
+ "lang": "ar",
+ "dir": "rtl",
+ "start_url": "./index.html",
+ "scope": "./",
+ "display": "standalone",
+ "orientation": "portrait",
+ "background_color": "#FFF7EA",
+ "theme_color": "#E8892B"
+}
