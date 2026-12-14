@@ -462,7 +462,6 @@ var UI={
 "الروتين المصور":"Visual Routine",
 "الصباح ☀️":"Morning ☀️","في الليل 🌙":"At night 🌙",
 "＋ روتين جديد":"+ New routine",
-"في النسخة الكاملة تضيفين روتينًا بصورك":"In the full version you add a routine with your own photos",
 "الطفل يضغط على كل خطوة يكملها بنفسه، وهذا يقلل نوبات الرفض ويبني الاستقلالية.":"The child taps each step he completes himself; this reduces refusal tantrums and builds independence.",
 "أحسنت! اكتملت خطوة ⭐":"Well done! A step is done ⭐",
 "أستيقظ من النوم":"I wake up","أدخل الحمام":"I go to the bathroom","أغسل أسناني":"I brush my teeth","ألبس ملابسي":"I get dressed","أتناول فطوري":"I eat my breakfast","أجهز حقيبتي":"I pack my bag","أستحمّ":"I take a bath","ألبس ملابس النوم":"I put on my pajamas","قصة قبل النوم":"A bedtime story","أنام":"I sleep",
@@ -480,17 +479,12 @@ var UI={
 "ملاحظة الأسبوع 🩺":"Note of the week 🩺",
 "يوسف بدأ يقلد صوت «ب» وحده، تقدم ممتاز. الأسبوع القادم سنزيد كلمات «م». إذا لم يحدث تقدم في ٤ أسابيع، فالأفضل تقييم عند دكتور.":"Youssef started imitating the 'b' sound on his own; excellent progress. Next week we add 'm' words. If there is no progress in 4 weeks, a doctor's evaluation is best.",
 "تحميل التقرير PDF":"Download the PDF report",
-"النسخة الكاملة ⭐":"Full version ⭐",
-"مجاني":"Free","المستوى الأول كامل":"The whole first level","شهري":"Monthly","كل المحتوى + التقارير":"All content + reports","سنوي":"Yearly","شهرين هدية":"2 months free","الأكثر اختيارًا":"Most chosen",
 "✅ كل الأنشطة والمكتبة كاملة + خطة أسبوعية متجددة":"✅ All activities and the full library + a weekly renewing plan",
 "✅ ٦٠ نشاطًا تدريبيا و٦ قصص اجتماعية كاملة":"✅ 60 training activities and 6 full social stories",
 "✅ قالب الكلمة الثلاثي: صورة ← فم البومة ← مشهد":"✅ The triple word template: picture <- owl's mouth <- scene",
 "✅ ميزان مشاعري + ألبوم كلماتي + مقارنة التقدم":"✅ Feelings meter + word album + progress comparison",
 "✅ سجل نوبات ABC + بروتوكول نوبة الغضب":"✅ ABC tantrum log + tantrum protocol",
 "✅ دروس تدريب الأم + تقرير PDF أسبوعي للدكتور":"✅ Mom-training lessons + a weekly PDF report for the doctor",
-"✅ أول ٧ أيام تجربة مجانية":"✅ First 7 days free",
-"افتحي كل المحتوى":"Open all content",
-"شاشة دفع تجريبية":"Demo payment screen",
 "ميزان مشاعري":"My Feelings Meter",
 "دعي طفلك يشير إلى حالته الآن.":"Let your child point to how he feels now.",
 "الميزان يعلمه تسمية مشاعره بدلًا من التعبير عنها بالصراخ.":"The meter teaches him to name his feelings instead of screaming them.",
@@ -579,17 +573,6 @@ var UI={
 };
 
 
-var PLANS=[
- {n:'كل المحتوى',s:'',it:['١٢ خطوة في مسار الكلام الأول','٦٠ نشاطًا تدريبيا في مكتبة الأنشطة','٦ قصص اجتماعية مصورة + أسئلة حوار','ميزان مشاعري وألبوم كلماتي (صور وتسجيلات صوتية)','لوحة النجوم والروتين المصور','تمرين التنفس ومكتبة الهدوء','تقرير الأسبوع على الشاشة']},
- {n:'مسار الكلام الكامل',s:'',it:['كل ما في الخطة المجانية','مسار نطق الأصوات كاملًا (١٢ خطوة)','دروس تدريب الأم الاثنا عشر وركن الأهل','أسئلة الأهل المجابة','مقارنة تقدم الكلمات أسبوعًا بأسبوع']},
- {n:'المتابعة الكاملة',s:'',it:['كل ما في الخطة الشهرية','متابعة التقدم على مدى ١٢ أسبوعًا كاملة']}
-];
-function planOpen(i){var p=PLANS[i];if(!p)return;
-  document.getElementById('planTitle').textContent=p.n;
-  document.getElementById('planSub').textContent=p.s;
-  document.getElementById('planBody').innerHTML=p.it.map(function(t){return '<div class="plan-li"><i>✓</i><span>'+t+'</span></div>'}).join('');
-  document.getElementById('planSheet').classList.add('on');}
-function planClose(){document.getElementById('planSheet').classList.remove('on');}
 function twMicOK(){try{return localStorage.getItem('tws_micok')==='1'}catch(e){return false}}
 function twMicToggle(){var on=!twMicOK();try{localStorage.setItem('tws_micok',on?'1':'0')}catch(e){}
   var b=document.getElementById('micTog');if(b)b.textContent=on?'إيقاف التسجيل الصوتي':'السماح بالتسجيل الصوتي';
