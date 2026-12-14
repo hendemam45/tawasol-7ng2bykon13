@@ -24,8 +24,8 @@ body{font-family:'Noto Kufi Arabic',sans-serif;background:var(--cream);color:var
 .pad{padding:6px 18px}
 .hero{background:linear-gradient(160deg,#BFE8D6,#8FD3BC 55%,#FBE3AE);border-radius:0 0 34px 34px;padding:26px 22px 20px;text-align:center}
 .hero img{width:150px;height:150px;border-radius:50%;box-shadow:var(--shadow);background:#fff}
-.logo-name{font-size:30px;font-weight:800;color:var(--mintd);margin-top:10px}
-.logo-sub{font-size:14px;color:#2c5d49;margin-top:4px;line-height:1.9}
+.logo-name{font-size:30px;font-weight:800;color:#276A4D;margin-top:10px}
+.logo-sub{font-size:14px;color:#244C3B;margin-top:4px;line-height:1.9}
 .btn{display:block;border:none;border-radius:18px;padding:15px;font-family:inherit;font-size:16px;font-weight:700;cursor:pointer;transition:transform .08s;text-align:center}
 .btn:active{transform:scale(.97)}
 .btn-mint{background:var(--mintd);color:#fff;box-shadow:0 8px 16px rgba(46,125,91,.30)}
