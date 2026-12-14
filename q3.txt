@@ -85,36 +85,15 @@ mFw34Hg/zFYdjLvt055A2n8K67UI0msbiOQhUaNgSTwOK4zTMeU4xxnINc9Ve9c/TODq7ngZ0n9mX4P/
 <div id="repBody"></div>
 <div class="pad">
 <button class="btn btn-mint" onclick="printReport()">تقرير للدكتور (طباعة / PDF)</button>
-<button class="btn btn-ghost" style="margin-top:8px" onclick="go('s11')">النسخة الكاملة ⭐</button>
 </div>
 </div>
 
 <div class="screen" id="s11">
-<div class="topbar"><button class="backbtn" onclick="go('s2')">→</button><div class="ttitle">تواصل طفلي برو</div></div>
-<div class="card" style="text-align:center;padding-top:26px">
-<div class="price-row">
-<div class="price-card" onclick="planOpen(0)"><span>مجاني</span><b>٠</b><span>المستوى الأول كامل</span><span class="pc-more">ما يشمله ›</span></div>
-<div class="price-card best" onclick="planOpen(1)"><div class="pc-tag">الأكثر اختيارًا</div><span>شهري</span><b>٩٩ ج</b><span>كل المحتوى + التقارير</span><span class="pc-more">ما يشمله ›</span></div>
-<div class="price-card" onclick="planOpen(2)"><span>سنوي</span><b>٧٩٩ ج</b><span>شهرين هدية</span><span class="pc-more">ما يشمله ›</span></div>
+<div class="topbar"><button class="backbtn" onclick="go('s2')">→</button><div class="ttitle">المحتوى كامل</div></div>
+<div class="card" style="text-align:center;padding:24px 18px">
+<p style="font-size:14px;line-height:2;margin:0">كل المحتوى مفتوح بالكامل: الأنشطة والمكتبة والقصص ومسار نطق الأصوات ودروس تدريب الأم وتقرير الطبيب.<br>لا يوجد اشتراك ولا دفع داخل التطبيق.</p>
 </div>
-<ul style="text-align:right;font-size:12.5px;line-height:2.2;margin:14px 6px 8px;list-style:none">
-<li><i class="ck">✓</i> كل الأنشطة والمكتبة كاملة + خطة أسبوعية متجددة</li>
-<li><i class="ck">✓</i> ٦٠ نشاطًا تدريبيا و٦ قصص اجتماعية كاملة</li>
-<li><i class="ck">✓</i> قالب الكلمة الثلاثي: صورة ← فم البومة ← مشهد</li>
-<li><i class="ck">✓</i> ميزان مشاعري + ألبوم كلماتي + مقارنة التقدم</li>
-<li><i class="ck">✓</i> سجل نوبات ABC + بروتوكول نوبة الغضب</li>
-<li><i class="ck">✓</i> دروس تدريب الأم + تقرير PDF أسبوعي للدكتور</li>
-<li><i class="ck">✓</i> كل المحتوى مفتوح الآن — من غير دفع</li>
-</ul>
-
-
-</div>
-<div class="sheet" id="planSheet" onclick="if(event.target===this)planClose()"><div class="sheet-in">
-  <h4 id="planTitle" style="font-size:16px;margin-bottom:2px">الخطة</h4>
-  <p id="planSub" style="font-size:12px;color:var(--soft);margin-bottom:10px"></p>
-  <div id="planBody"></div>
-  <button class="btn btn-ghost" style="margin-top:12px" onclick="planClose()">إغلاق</button>
-</div></div>
+<div class="pad"><button class="btn btn-mint" onclick="go('s2')">رجوع للرئيسية</button></div>
 </div>
 
 <!-- 12 MOOD METER -->
