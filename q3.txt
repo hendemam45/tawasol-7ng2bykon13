@@ -106,8 +106,8 @@ mFw34Hg/zFYdjLvt055A2n8K67UI0msbiOQhUaNgSTwOK4zTMeU4xxnINc9Ve9c/TODq7ngZ0n9mX4P/
 <li><i class="ck">✓</i> دروس تدريب الأم + تقرير PDF أسبوعي للدكتور</li>
 <li><i class="ck">✓</i> كل المحتوى مفتوح الآن — من غير دفع</li>
 </ul>
-<button class="btn btn-pink" onclick="toast('نسخة تجريبية — الدفع غير مفعّل')">افتحي كل المحتوى</button>
-<p class="sub-note" style="margin-top:10px">نسخة تجريبية • الأسعار مقترحة والدفع غير مفعّل حاليًا</p>
+
+
 </div>
 <div class="sheet" id="planSheet" onclick="if(event.target===this)planClose()"><div class="sheet-in">
   <h4 id="planTitle" style="font-size:16px;margin-bottom:2px">الخطة</h4>
