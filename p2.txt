@@ -60,8 +60,8 @@ NLLbxp6uzN/hXrU82qRjaxxPBRb3ON+Fnwv/AOEVguZdVS2ur+8RYhbYEixqGDfMehO5VPHTb1r1y20q
 <li><i class="ck">✓</i> دروس تدريب الأم + تقرير PDF أسبوعي للدكتور</li>
 <li><i class="ck">✓</i> أول ٧ أيام تجربة مجانية</li>
 </ul>
-<button class="btn btn-pink" onclick="toast('شاشة دفع تجريبية')">ابدئي التجربة المجانية</button>
-<p class="sub-note" style="margin-top:10px">إلغاء في أي وقت • الدفع عن طريق متجر التطبيقات</p>
+
+
 </div>
 <div class="sheet" id="planSheet" onclick="if(event.target===this)planClose()"><div class="sheet-in">
   <h4 id="planTitle" style="font-size:16px;margin-bottom:2px">الخطة</h4>
