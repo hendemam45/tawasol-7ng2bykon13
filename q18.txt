@@ -553,7 +553,7 @@ var UI={
 "يركب كلمتين معا من عنده («أريد ماء»)؟":"Does he put two words together on his own ('I want water')?",
 "يسأل أسئلة بنفسه وليس فقط يجيب؟":"Does he ask questions himself, not only answer?",
 "يحكي شيئًا حدث له («لعبت كرة»)؟":"Does he tell you something that happened to him ('I played ball')?",
-"أنتِ وأبوه تفهمان ٧٥٪ من كلامه على الأقل؟":"Do you and his father understand at least 75% of his speech?",
+"هل يفهمه شخص غريب عنه (جار أو بائع) ٧٥٪ من كلامه على الأقل؟":"Does someone unfamiliar with him (a neighbour or a shopkeeper) understand at least 75% of his speech?",
 "ينطق ب، م، ت، ن، و، ي بشكل صحيح في أول الكلمة؟":"Does he say b, m, t, n, w, y correctly at the start of words?",
 "يأخذ دوره في الكلام واللعب؟":"Does he take his turn in talking and play?",
 "ينظر في عينيك عندما تكلمينه؟":"Does he look into your eyes when you talk to him?",
