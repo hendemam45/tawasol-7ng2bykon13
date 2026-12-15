@@ -433,7 +433,7 @@ var UI={
 "نشاط الفقاعات":"The Bubbles Activity",
 "١ صورة الكلمة":"1 Word picture","٢ فم البومة 🔊":"2 Owl's mouth 🔊","٣ في مشهد":"3 In a scene",
 "«فقاعات» — بطاقة الكلمة بالصورة: يرى الطفل الصورة ويسمع الاسم.":"'Bubbles' — the word card with its picture: the child sees the picture and hears the name.",
-"البومة تنطق «بـ… فقاعات» ببطء وبفم مكبّر، ويقلدها الطفل أمام الكاميرا.":"The owl says 'b... bubbles' slowly with an enlarged mouth, and the child imitates it in front of the camera.",
+"البومة تنطق «بـ… فقاعات» ببطء وبفم مكبّر، ويقلدها الطفل أمام المرآة.":"The owl says 'b... bubbles' slowly with an enlarged mouth, and the child imitates it in front of the mirror.",
 "مشهد قصير: فقاعات تطير، ويفرقعها الطفل ويقول الكلمة وحده.":"A short scene: bubbles fly, the child pops them, and says the word on his own.",
 "كلام":"Speech","من سنة إلى ٣ سنوات":"From 1 to 3 years",
 "اجلسي أمام طفلك على نفس المستوى، وشغّلي الفقاعات.":"Sit in front of your child at his level, and run the bubbles.",
