@@ -65,7 +65,7 @@ CtQ3YzqVFBXY7UNTMmYYDhO7DvWbRRUXPMnNzd2JS0UUEmR4q8S2/hbR5NQnQyNkJFEDgyOegz6cEn6V
 <div class="topbar"><button class="backbtn" onclick="go('s2')">→</button><div class="ttitle">خطة اليوم</div></div>
 <div class="card" style="display:flex;align-items:center;gap:12px;background:linear-gradient(135deg,#DDF3E7,#FFF3D6)">
 <div style="font-size:34px">🎯</div>
-<div><h4 style="font-size:14px">هدف الأسبوع</h4><p style="font-size:12px;color:var(--soft);line-height:1.8">يقول ٥ كلمات جديدة بصوت واضح: بو، با، ماما، ماء، باب</p></div>
+<div><h4 style="font-size:14px">هدف الأسبوع</h4><p style="font-size:12px;color:var(--soft);line-height:1.8">يقول ٥ كلمات جديدة بصوت واضح: ماما، بابا، ماء، تيتا، دادا</p></div>
 </div>
 <div class="plan-item" onclick="go('s5')">
 <div class="num" style="background:var(--pink)">١</div>
