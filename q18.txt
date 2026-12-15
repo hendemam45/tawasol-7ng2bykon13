@@ -422,7 +422,7 @@ var UI={
 "طفلك يسير بشكل جيد لعمره. واصلي خطة التنشيط، وراقبي المؤشرات كل شهر.":"Your child is doing well for his age. Keep the stimulation plan, and watch the indicators every month.",
 "خطة اليوم":"Today's Plan",
 "هدف الأسبوع":"This week's goal",
-"يقول ٥ كلمات جديدة بصوت واضح: بو، با، ماما، ماء، باب":"Says 5 new words clearly: boo, ba, mama, water, papa",
+"يقول ٥ كلمات جديدة بصوت واضح: ماما، بابا، ماء، تيتا، دادا":"Says 5 new words clearly: mama, papa, water, teta, dada",
 "الفقاعات":"Bubbles","أحضر + اسم":"Bring + name",
 "تقوية عضلات الفم + صوت «ب»":"Strengthening mouth muscles + the B sound",
 "أوامر بسيطة بكلمة واحدة «أحضر الكوب»":"Simple one-word commands: 'bring the cup'",
