@@ -249,7 +249,7 @@ mFw34Hg/zFYdjLvt055A2n8K67UI0msbiOQhUaNgSTwOK4zTMeU4xxnINc9Ve9c/TODq7ngZ0n9mX4P/
   <div class="setrow"><h4>مدة الجلسة اليومية</h4><div class="chips"><div class="chip on">١٠ دقائق</div><div class="chip">١٥ دقيقة</div><div class="chip">٢٠ دقيقة</div></div>
     <p style="font-size:11px;color:var(--soft);margin-top:8px;line-height:1.8">للأطفال أقل من ٣ سنوات لا تزيد الجلسة عن ١٠ دقائق، ويغلق التطبيق اليوم برسالة لطيفة بعدها.</p></div>
   <button class="btn btn-mint" style="margin:14px 18px 0" onclick="toast('حُفظت الإعدادات ✓');go('s2')">احفظي الإعدادات</button>
-  <p class="sub-note" style="margin-top:14px;text-align:center">محتوى تدريبي منزلي مبني على أساليب تدريب معروفة • التطبيق لا يغني عن تقييم الدكتور<br>الإصدار ١٫٠ — بناء ٢٠٢٦-١٢-١٥</p>
+  <p class="sub-note" style="margin-top:14px;text-align:center">محتوى تدريبي منزلي مبني على أساليب تدريب معروفة • التطبيق لا يغني عن تقييم الدكتور<br>الإصدار {{BUILD_STAMP}}</p>
 </div>
 
 <!-- overlays -->
