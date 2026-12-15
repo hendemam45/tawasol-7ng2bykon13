@@ -296,4 +296,4 @@ ready(function(){
 });
 })();
 
-;(function(){try{var s=document.createElement('script');s.src='care.js?v=1';document.body.appendChild(s)}catch(e){}})();
+;(function(){try{var s=document.createElement('script');s.src='care.js?v=2';document.body.appendChild(s)}catch(e){}})();
