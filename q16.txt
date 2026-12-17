@@ -58,7 +58,7 @@ function albmRec(ix){if(albmRecorder){albmStopRec();return;}
   }).catch(function(){toast('لم يُسمح باستخدام الميكروفون')});}
 function albmStopRec(){if(albmRecorder&&albmRecorder.state!=='inactive'){albmRecorder.stop();}}
 function albmBar(on){var b=document.getElementById('albmBar');if(b)b.classList.toggle('on',!!on);}
-function albmPlay(ix){var m=albmGet(),r=m[ALBUM[ix][0]]||{};if(!r.aud){toast('لا يوجد تسجيل بعد');return;}try{new Audio(r.aud).play();}catch(e){toast('تعذر التشغيل. جرّبي تاني. تقدّم طفلك محفوظ.');}}
+function albmPlay(ix){var m=albmGet(),r=m[ALBUM[ix][0]]||{};if(!r.aud){toast('لا يوجد تسجيل بعد. سجّلي من تبويب أهلي الأول. تقدّم طفلك محفوظ.');return;}try{new Audio(r.aud).play();}catch(e){toast('تعذر التشغيل. جرّبي تاني. تقدّم طفلك محفوظ.');}}
 function albmPlayWord(ix){speak(ALBUM[ix][0],0.75);}
 function albmClear(ix){var m=albmGet(),w=ALBUM[ix][0];delete m[w];albmSet(m);renderAlbum();albmSheet(ix);toast('تم المسح');}
 window.addEventListener('load',function(){renderAlbum();});
