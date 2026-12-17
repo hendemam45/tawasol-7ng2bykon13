@@ -48,7 +48,7 @@ function albmRec(ix){if(albmRecorder){albmStopRec();return;}
   if(!twMicOK()){toast('التسجيل الصوتي مغلق. يُفعَّل بموافقة ولي الأمر من ركن الأهل.');return;}
   albmRix=ix;albmChunks=[];
   navigator.mediaDevices.getUserMedia({audio:true}).then(function(st){
-    try{albmRecorder=new MediaRecorder(st);}catch(e){toast('تعذر بدء التسجيل');st.getTracks().forEach(function(t){t.stop()});return;}
+    try{albmRecorder=new MediaRecorder(st);}catch(e){toast('تعذر بدء التسجيل، اسمحي للمتصفح باستخدام الميكروفون وجرّبي تاني');st.getTracks().forEach(function(t){t.stop()});return;}
     albmRecorder.ondataavailable=function(e){if(e.data&&e.data.size)albmChunks.push(e.data)};
     albmRecorder.onstop=function(){st.getTracks().forEach(function(t){t.stop()});
       var blob=new Blob(albmChunks,{type:albmRecorder.mimeType||'audio/webm'});
@@ -58,7 +58,7 @@ function albmRec(ix){if(albmRecorder){albmStopRec();return;}
   }).catch(function(){toast('لم يُسمح باستخدام الميكروفون')});}
 function albmStopRec(){if(albmRecorder&&albmRecorder.state!=='inactive'){albmRecorder.stop();}}
 function albmBar(on){var b=document.getElementById('albmBar');if(b)b.classList.toggle('on',!!on);}
-function albmPlay(ix){var m=albmGet(),r=m[ALBUM[ix][0]]||{};if(!r.aud){toast('لا يوجد تسجيل بعد');return;}try{new Audio(r.aud).play();}catch(e){toast('تعذر التشغيل');}}
+function albmPlay(ix){var m=albmGet(),r=m[ALBUM[ix][0]]||{};if(!r.aud){toast('لا يوجد تسجيل بعد');return;}try{new Audio(r.aud).play();}catch(e){toast('تعذر التشغيل، جرّبي تاني');}}
 function albmPlayWord(ix){speak(ALBUM[ix][0],0.75);}
 function albmClear(ix){var m=albmGet(),w=ALBUM[ix][0];delete m[w];albmSet(m);renderAlbum();albmSheet(ix);toast('تم المسح');}
 window.addEventListener('load',function(){renderAlbum();});
