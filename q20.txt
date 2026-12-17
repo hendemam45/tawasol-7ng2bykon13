@@ -5,5 +5,8 @@
 <div class="psheet" id="printSheet"></div>
 <div class="pad"><button class="btn btn-mint" onclick="window.print()">طباعة / حفظ PDF</button></div>
 </div>
+<script>/* BUILD_STAMP-HIDE */
+(function(){function f(){try{var w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT,{acceptNode:function(n){return n.nodeValue&&n.nodeValue.indexOf('{{')>-1?1:3}}),n;while((n=w.nextNode())){var t=n.nodeValue.replace(/\s*•?\s*\{\{BUILD_STAMP\}\}/g,'').replace(/الإصدار\s*$/,'').trim();if(!t){if(n.parentElement)n.parentElement.style.display='none'}else{n.nodeValue=t}}}catch(e){}}[600,1800,3500].forEach(function(ms){setTimeout(f,ms)})})();
+</script>
 </body>
 </html>
