@@ -26,12 +26,13 @@
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
   function dayKey() { var d = new Date(); return d.getFullYear() + '-' + ('0' + (d.getMonth() + 1)).slice(-2) + '-' + ('0' + d.getDate()).slice(-2); }
   function dayNum() { return Math.floor((new Date().setHours(0, 0, 0, 0) - new Date(2026, 0, 1).getTime()) / 864e5); }
+  function careState() { try { var v = localStorage.getItem('care.tawasol.s'); if (v) return JSON.parse(v); } catch (e) {} try { return JSON.parse(localStorage.getItem('care.s') || 'null'); } catch (e) { return null; } }
   function kidName() { var e = document.getElementById('homeName'); var n = e ? e.textContent.trim() : '';
-    if (!n || n === 'طفلك') { try { var cs = JSON.parse(localStorage.getItem('care.s') || 'null'); var c0 = cs && cs.children && (cs.children[cs.cur] || cs.children[0]); if (c0 && c0.name) n = c0.name; } catch (x) {} } return (!n || n === 'طفلك') ? 'طفلك' : n; }
+    if (!n || n === 'طفلك') { try { var cs = careState(); var c0 = cs && cs.children && (cs.children[cs.cur] || cs.children[0]); if (c0 && c0.name) n = c0.name; } catch (x) {} } return (!n || n === 'طفلك') ? 'طفلك' : n; }
 
   function profile() {
     var c = null;
-    try { var s = JSON.parse(localStorage.getItem('care.s') || 'null'); if (s && s.children && s.children.length) c = s.children[s.cur] || s.children[0]; } catch (e) {}
+    try { var s = careState(); if (s && s.children && s.children.length) c = s.children[s.cur] || s.children[0]; } catch (e) {}
     var y = null, goal = null, from = '';
     if (c && c.m != null) { y = Math.max(1, Math.min(6, Math.floor(c.m / 12))); goal = c.goal; from = 'profile'; }
     if (y == null) { var a = ld(AGEK, null); if (a) { y = +a; from = 'chip'; } }
