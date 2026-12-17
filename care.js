@@ -290,7 +290,7 @@ q('#cr-rs').onclick=function(){
 if(!navigator.mediaDevices||!window.MediaRecorder){q('#cr-rm').textContent='التسجيل غير متاح على هذا المتصفح.';return}
 navigator.mediaDevices.getUserMedia({audio:true}).then(function(s){chunks=[];mr=new MediaRecorder(s);mr.ondataavailable=function(e){chunks.push(e.data)};
 mr.onstop=function(){s.getTracks().forEach(function(t){t.stop()});var bl=new Blob(chunks,{type:mr.mimeType||'audio/webm'});var lbl=(q('#cr-rl')||{}).value||'تسجيل';var kd=q('#cr-rk')?q('#cr-rk').value:'f';if(q('#cr-who')&&q('#cr-who').value)lbl=lbl+' - '+q('#cr-who').value;recPut({id:'r'+Date.now(),k:child().id,lbl:lbl,kind:kd,t:Date.now(),blob:bl},function(){recPrune(null,function(n){q('#cr-rm').textContent=n?('تم الحفظ. وحُذف '+n+' تسجيل قديم تلقائيًا للحفاظ على مساحة التطبيق.'):'تم الحفظ.'});recList()})};
-mr.start();q('#cr-rm').textContent='جارٍ التسجيل...';q('#cr-rs').disabled=true;q('#cr-rp').disabled=false}).catch(function(){q('#cr-rm').textContent='لم يُسمح بالميكروفون. يمكنك تفعيله من إعدادات المتصفح ثم المحاولة، والتطبيق يعمل بدونه.'})};
+mr.start();q('#cr-rm').textContent='جارٍ التسجيل...';q('#cr-rs').disabled=true;q('#cr-rp').disabled=false}).catch(function(){q('#cr-rm').textContent='لم يُسمح بالميكروفون. تقدري تفعّليه من إعدادات المتصفح وجرّبي تاني، والتطبيق يعمل بدونه.'})};
 q('#cr-rp').onclick=function(){if(mr&&mr.state==='recording')mr.stop();q('#cr-rs').disabled=false;q('#cr-rp').disabled=true}}
 function recList(){recAll(function(a){var el=ov&&ov.querySelector('#cr-rlist');if(!el)return;var c=child();a=a.filter(function(r){return r.k===c.id}).sort(function(x,y){return x.t-y.t});
 var h='';var kids=a.filter(function(r){return r.kind==='c'});
